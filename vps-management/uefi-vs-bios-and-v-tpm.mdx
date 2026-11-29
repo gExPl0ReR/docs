@@ -27,6 +27,16 @@ Open your VPS under **Services → My Services**, then select **Server Informati
   <img src="/images/portal-system-configuration-dialog.png" alt="Boot Settings within the System Configuration dialog" style={{ maxWidth: "520px", margin: "0 auto" }} />
 </Frame>
 
+## UEFI enrolled keys and NVRAM reset
+
+Selecting **Boot Mode → UEFI** also makes **UEFI Enrolled Keys** and **UEFI NVRAM Reset** configurable in **Boot Settings**.
+
+- **UEFI Enrolled Keys** controls the use of pre-enrolled Secure Boot keys. It is separate from Software TPM.
+- **UEFI NVRAM Reset → No** requests no reset.
+- **UEFI NVRAM Reset → During next power cycle** schedules a reset of stored UEFI settings for the next full power cycle. Click **Apply**, then use the [power-cycle procedure](/vps-management/power-cycle-or-reboot-a-vps) when ready.
+
+Resetting NVRAM can affect an existing installation's ability to boot. See the [System Configuration explanation and screenshots](/vps-management/system-configuration-dialog#additional-options-when-uefi-is-selected) before requesting a reset.
+
 ## 🧭 BIOS vs UEFI
 
 ### 🟢 BIOS (default)

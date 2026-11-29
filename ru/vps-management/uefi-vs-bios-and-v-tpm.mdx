@@ -26,6 +26,16 @@ VPS EDIS Global поддерживают **BIOS (традиционная заг
   <img src="/images/portal-system-configuration-dialog.png" alt="Boot Settings в окне System Configuration" style={{ maxWidth: "520px", margin: "0 auto" }} />
 </Frame>
 
+## Ключи UEFI и сброс NVRAM {#uefi-enrolled-keys-and-nvram-reset}
+
+При выборе **Boot Mode → UEFI** в разделе **Boot Settings** также становятся доступны настройки **UEFI Enrolled Keys** и **UEFI NVRAM Reset**.
+
+- **UEFI Enrolled Keys** управляет использованием предустановленных ключей Secure Boot. Это отдельная настройка, не Software TPM.
+- **UEFI NVRAM Reset → No** не запрашивает сброс.
+- **UEFI NVRAM Reset → During next power cycle** планирует сброс сохранённых настроек UEFI при следующем полном выключении и повторном включении VPS. Нажмите **Apply**, затем в подходящий момент выполните [полное выключение и повторное включение](/ru/vps-management/power-cycle-or-reboot-a-vps).
+
+Сброс NVRAM может повлиять на загрузку существующей установки. Перед запросом сброса прочитайте [пояснения и посмотрите снимки экрана в руководстве System Configuration](/ru/vps-management/system-configuration-dialog#additional-options-when-uefi-is-selected).
+
 ## 🧭 BIOS и UEFI {#-bios-vs-uefi}
 
 ### 🟢 BIOS (по умолчанию) {#-bios-default}

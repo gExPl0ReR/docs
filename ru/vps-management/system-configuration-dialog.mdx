@@ -43,6 +43,37 @@ System Configuration позволяет управлять:
 - **Boot Mode:** BIOS или UEFI
 - **TPM:** Disabled или Software TPM (vTPM)
 
+### Дополнительные параметры при выборе UEFI {#additional-options-when-uefi-is-selected}
+
+Если выбрать **Boot Mode → UEFI**, в разделе **Boot Settings** также можно настроить **UEFI Enrolled Keys** и **UEFI NVRAM Reset**.
+
+<Frame caption="Выбраны UEFI и Software TPM. Показанные значения служат примером и не являются рекомендацией для любой ОС.">
+  <img src="/images/portal-uefi-boot-settings.png" alt="Boot Settings с выбранным UEFI: Software TPM, UEFI Enrolled Keys и UEFI NVRAM Reset" style={{ maxWidth: "520px", margin: "0 auto" }} />
+</Frame>
+
+#### UEFI Enrolled Keys {#uefi-enrolled-keys}
+
+Параметр управляет использованием предустановленных ключей для проверки подписей **Secure Boot**. Выберите **Yes**, если такие ключи нужны для вашей конфигурации. Это отдельная настройка, не **Software TPM**. Сам выбор UEFI или TPM не подтверждает, что Secure Boot активен в гостевой ОС.
+
+#### UEFI NVRAM Reset {#uefi-nvram-reset}
+
+Используйте этот параметр, если намеренно хотите сбросить сохранённые настройки прошивки UEFI.
+
+| Значение | Результат |
+| --- | --- |
+| **No** | Сброс NVRAM не запрашивается. |
+| **During next power cycle** | Сброс запланирован на следующее полное выключение и повторное включение VPS. |
+
+<Frame caption="Варианты UEFI NVRAM Reset: No и During next power cycle. Сам выбор значения не выключает и не включает VPS.">
+  <img src="/images/portal-uefi-nvram-reset-menu.png" alt="Список UEFI NVRAM Reset с вариантами During next power cycle и No" style={{ maxWidth: "520px", margin: "0 auto" }} />
+</Frame>
+
+Нажмите **Apply**, чтобы сохранить выбор, затем в подходящий момент выполните [полное выключение и повторное включение VPS](/ru/vps-management/power-cycle-or-reboot-a-vps). Обычная перезагрузка внутри ОС не заменяет эту процедуру. Оставьте **No**, если не планируете сброс.
+
+<Warning>
+  Сброс NVRAM может повлиять на загрузку существующей установки. Перед изменением настроек прошивки или ключей сохраните важные данные и держите ключ восстановления шифрования диска вне VPS.
+</Warning>
+
 ### Поведение по умолчанию {#default-behavior}
 
 - Для максимальной совместимости по умолчанию используются **BIOS** и **отключённый TPM**.
