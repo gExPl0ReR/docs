@@ -34,6 +34,10 @@ KVM VPS с 20 ГБ дискового пространства (KVM Starter и �
 
 ## Установка {#installation}
 
+<Warning>
+  При использовании **UEFI или vTPM** на VPS EDIS Global **драйвер диска должен быть VirtIO; IDE не работает**. Если установщик Windows не видит диск, загрузите драйвер хранения VirtIO, как описано ниже. Перед изменением существующей установки подготовьте драйвер и резервную копию; см. [руководство по UEFI, vTPM и драйверу диска](/ru/vps-management/uefi-vs-bios-and-v-tpm).
+</Warning>
+
 <Steps>
   <Step title="Войдите в панель управления">
     [Панель управления VPS](https://manage.edisglobal.com/clientarea.php)

@@ -17,6 +17,12 @@ These options are primarily relevant for **operating system compatibility**, esp
 Open your VPS under **Services → My Services**, then select **Server Information → System Configuration**. The controls are in **Boot Settings**. After applying a manual change, follow the required [power-cycle instructions](/vps-management/power-cycle-or-reboot-a-vps).
 
 
+<Warning>
+  **UEFI or vTPM requires the VirtIO disk driver on EDIS Global VPS. IDE will not work with this configuration.** In **System Configuration**, set **Disk Driver** to **VirtIO**. This is separate from **Network Driver**.
+
+  Before changing an existing installation, make a backup and confirm that the guest OS has the VirtIO storage driver installed. Changing the disk controller without that driver can prevent the OS from booting. If a Windows installer cannot see the disk, load the appropriate VirtIO storage driver instead of switching to IDE. Apply manual hardware changes with a full [power cycle](/vps-management/power-cycle-or-reboot-a-vps).
+</Warning>
+
 <Frame caption="Example selections; select settings appropriate to your installed OS.">
   <img src="/images/portal-system-configuration-dialog.png" alt="Boot Settings within the System Configuration dialog" style={{ maxWidth: "520px", margin: "0 auto" }} />
 </Frame>
@@ -102,7 +108,7 @@ Manual BIOS / UEFI / TPM settings are relevant when:
 
 - Your VPS uses the **System Configuration settings**
 - If needed:
-  1. Change Boot Mode / TPM
+  1. Set Boot Mode / TPM as required and select **Disk Driver → VirtIO** when using UEFI or vTPM
   2. **Power-cycle the VPS**
   3. Boot your image
 
@@ -139,7 +145,7 @@ Manual BIOS / UEFI / TPM settings are relevant when:
 
 - Keep the existing boot mode for an installed system.
 - For a new custom image, follow its BIOS/UEFI and TPM requirements. Linux images may support either mode.
-- For Windows 11, select UEFI and Software TPM; check the remaining OS requirements as well.
+- For Windows 11, select UEFI, Software TPM and **Disk Driver → VirtIO**; check the remaining OS requirements as well.
 
 ---
 

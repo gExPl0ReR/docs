@@ -16,6 +16,12 @@ VPS EDIS Global поддерживают **BIOS (традиционная заг
 
 Откройте VPS в **Services → My Services**, затем **Server Information → System Configuration**. Параметры находятся в **Boot Settings**. После ручного изменения выполните необходимые [инструкции по полному перезапуску](/ru/vps-management/power-cycle-or-reboot-a-vps).
 
+<Warning>
+  **На VPS EDIS Global для UEFI или vTPM требуется драйвер диска VirtIO. IDE с такой конфигурацией не работает.** В **System Configuration** выберите **Disk Driver → VirtIO**. Это отдельная настройка, не **Network Driver**.
+
+  Перед изменением существующей установки создайте резервную копию и убедитесь, что в гостевой ОС установлен драйвер хранения VirtIO. Без него после смены контроллера диска ОС может перестать загружаться. Если установщик Windows не видит диск, загрузите подходящий драйвер хранения VirtIO вместо переключения на IDE. После ручного изменения виртуального оборудования выполните [полное выключение и повторное включение VPS](/ru/vps-management/power-cycle-or-reboot-a-vps).
+</Warning>
+
 <Frame caption="Пример выбранных параметров; выбирайте настройки, подходящие установленной ОС.">
   <img src="/images/portal-system-configuration-dialog.png" alt="Boot Settings в окне System Configuration" style={{ maxWidth: "520px", margin: "0 auto" }} />
 </Frame>
@@ -101,7 +107,7 @@ vTPM (Virtual Trusted Platform Module) — **программная эмуляц
 
 - VPS использует **настройки System Configuration**.
 - При необходимости:
-  1. Измените Boot Mode / TPM.
+  1. Настройте Boot Mode / TPM и при использовании UEFI или vTPM выберите **Disk Driver → VirtIO**.
   2. **Полностью выключите и снова включите VPS**.
   3. Загрузите свой образ.
 
@@ -138,7 +144,7 @@ vTPM (Virtual Trusted Platform Module) — **программная эмуляц
 
 - Сохраняйте существующий режим загрузки установленной системы.
 - Для нового собственного образа соблюдайте его требования к BIOS/UEFI и TPM. Образы Linux могут поддерживать любой из режимов.
-- Для Windows 11 выберите UEFI и Software TPM; также проверьте остальные требования ОС.
+- Для Windows 11 выберите UEFI, Software TPM и **Disk Driver → VirtIO**; также проверьте остальные требования ОС.
 
 ---
 

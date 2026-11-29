@@ -52,6 +52,7 @@ The System Configuration allows you to control:
 
 - The installed image and bootloader must support the selected BIOS or UEFI mode
 - Some modern systems (e.g. Windows 11) **require UEFI \+ TPM**
+- **UEFI or vTPM requires Disk Driver → VirtIO. IDE will not work with this configuration.**
 
 ### How settings are applied
 
@@ -104,11 +105,17 @@ For most users, **Cirrus** is sufficient. Windows might perform slightly better 
 The disk driver determines how your VPS’s storage device is presented to the guest operating system:
 
 - **Virtio (Recommended)**: High-performance paravirtualized driver. Requires Virtio drivers (Linux supports this natively; Windows may need drivers).
-- **IDE**: Highly compatible but slower performance.
+- **IDE**: Legacy compatibility option for BIOS with TPM disabled. It does not work with UEFI or vTPM.
 - **SCSI**: Balanced option for certain OS environments.
 
-> **For Mikrotik RouterOS**:\
-> Set **Disk Driver** to **IDE** to ensure compatibility.\
+<Warning>
+  **UEFI or vTPM requires the VirtIO disk driver on EDIS Global VPS. IDE will not work with this configuration.** In **System Configuration**, set **Disk Driver** to **VirtIO**. This is separate from **Network Driver**.
+
+  Before changing an existing installation, make a backup and confirm that the guest OS has the VirtIO storage driver installed. Changing the disk controller without that driver can prevent the OS from booting. If a Windows installer cannot see the disk, load the appropriate VirtIO storage driver instead of switching to IDE. Apply manual hardware changes with a full [power cycle](/vps-management/power-cycle-or-reboot-a-vps).
+</Warning>
+
+> **For Mikrotik RouterOS using BIOS with TPM disabled**:\
+> Set **Disk Driver** to **IDE** if required for image compatibility. With UEFI or vTPM, VirtIO is required.\
 > 📖 [Mikrotik CHR installation guide](https://docs.edisglobal.com/advanced-setup-guides/script-based-mikrotik-router-os-installation-guide-winbox)
 
 ---

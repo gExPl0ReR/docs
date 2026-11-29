@@ -34,6 +34,10 @@ Select **Local Upload**, click **Choose file**, and select the `.iso` file on yo
 
 ## Mount and boot the uploaded image
 
+<Warning>
+  When using **UEFI or vTPM**, set **System Configuration → Disk Driver → VirtIO** before booting the ISO. **IDE will not work with this configuration.** Windows installers may need the VirtIO storage driver loaded before the disk appears. Before changing an existing installation, prepare its driver and backup; see the [UEFI, vTPM and disk-driver guide](/vps-management/uefi-vs-bios-and-v-tpm).
+</Warning>
+
 After the transfer completes, close this dialog and open **Mount ISO**. Select the custom ISO filename shown for your VPS, then follow the [mount and boot instructions](/vps-management/mount-iso-image). Use [VNC / Open Console](/vps-management/enable-vnc-server) to work through the installer.
 
 Uploading or attaching an ISO does not install an operating system by itself. An installer can erase the VPS disk when you select its installation or partitioning actions, so back up any data you want to keep first.
