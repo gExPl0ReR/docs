@@ -1,133 +1,121 @@
 ---
 title: "Reinstall your VPS (Linux or Windows)"
 sidebarTitle: "Reinstall VPS"
-description: "Change or reinstall your VPS operating system free of charge using Reinstall OS in your control panel. Back up your data first: reinstallation erases it."
+description: "Rebuild your EDIS Global VPS with Linux or Windows. Follow short video guides, save your new password and reconnect after a clean OS installation."
 ---
 
-import { CtaButton } from "/snippets/cta-button.mdx";
+Start fresh or switch operating systems with **Reinstall OS** in the EDIS Global control panel. Reinstallation is free, and your VPS keeps the same IP addresses. Watch the guide for your operating system, then follow the steps below.
 
-## Can I change my operating system later, free of charge?
+<Warning>
+  **Reinstallation permanently erases all data on your VPS**, including files, applications and settings. [Back up everything you need](/getting-started/backups) before you begin, and check that you have selected the correct VPS.
+</Warning>
 
-**Yes. OS reinstallation is free of charge.** Your operating system selection at checkout is only your initial installation. You can reinstall your VPS with another available OS or version at any time using **Reinstall OS** in your control panel. You do not need to purchase a new VPS.
+## Watch the walkthrough
 
-For example, you can switch from **Debian 13 (Trixie)** to **Debian 12 (Bookworm)**, or choose another available Linux distribution. See the [available operating systems](/vps-management/os-availability).
+Both videos include English voice-over and on-screen captions. You can expand either video to full screen to see the controls more clearly.
 
-Changing the OS performs a **clean installation**. Existing data, applications and settings are erased, so back up anything you need before proceeding. Windows licensing and system requirements apply separately; a paid Windows licence is not included.
+<Tabs>
+  <Tab title="Linux" icon="linux">
+    **Linux in 87 seconds.** This example uses Ubuntu 24.04 LTS and shows how to choose an image, save your root password and prepare to reconnect over SSH.
 
-## Reinstall your VPS with a fresh OS
+    <video
+      controls
+      playsInline
+      preload="metadata"
+      className="w-full aspect-video rounded-xl"
+      aria-label="How to reinstall Linux on an EDIS Global VPS, with English narration and captions"
+      poster="/videos/vps-reinstall-linux-20261202.jpg"
+      src="/videos/vps-reinstall-linux-20261202.mp4"
+    >
+      Your browser does not support embedded video. <a href="/videos/vps-reinstall-linux-20261202.mp4">Watch the Linux reinstall walkthrough</a>, or follow the written steps below.
+    </video>
 
-<Frame caption="Reinstalling erases existing files, applications and settings. Back up first. Your VPS IP addresses stay the same.">
-  <img src="/images/vps-reinstall-erases-data.png" alt="Reinstalling erases existing files, applications and settings. Back up first. Your VPS IP addresses stay the same." />
-</Frame>
+    [Open the Linux video directly](/videos/vps-reinstall-linux-20261202.mp4)
+  </Tab>
+  <Tab title="Windows" icon="windows">
+    **Windows in 82 seconds.** This example uses Windows Server 2025 and shows how to choose an image, save your Administrator password and prepare to reconnect with Remote Desktop.
 
-You can reinstall your Virtual Private Server (VPS) with a clean operating system in just a few clicks.\
-Whether you’re switching from Linux to Windows or simply starting fresh, the **Reinstall OS** feature lets you rebuild your VPS quickly and securely.
+    <video
+      controls
+      playsInline
+      preload="metadata"
+      className="w-full aspect-video rounded-xl"
+      aria-label="How to reinstall Windows on an EDIS Global VPS, with English narration and captions"
+      poster="/videos/vps-reinstall-windows-20261202.jpg"
+      src="/videos/vps-reinstall-windows-20261202.mp4"
+    >
+      Your browser does not support embedded video. <a href="/videos/vps-reinstall-windows-20261202.mp4">Watch the Windows reinstall walkthrough</a>, or follow the written steps below.
+    </video>
 
-> ⚠️ **Important:** Reinstalling your VPS will permanently erase all data.\
-> Make sure you have backups before proceeding.
+    [Open the Windows video directly](/videos/vps-reinstall-windows-20261202.mp4)
+  </Tab>
+</Tabs>
 
-![Reinstall VPS Button](/assets/vps-reinstall-os-button.webp)
-
----
-
-## Watch: Linux auto-install video guide
-
-Watch this short tutorial to see how to reinstall your VPS with Linux.\
-We’ll walk you through the essential steps to ensure a smooth and successful installation.
-
-<iframe width="100%" height="450" src="https://www.loom.com/embed/33e129dad9554baebb562b3e84e9527a?sid=1010322b-9466-416f-a135-19e0f07a8951" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen />
-
----
-
-## Watch: Windows auto-install video guide
-
-This video shows you how to reinstall your VPS with Windows Server (RDP).\
-Learn how to start the reinstall, set your administrator password, and re-enable remote access.
-
-<iframe width="100%" height="450" src="https://www.loom.com/embed/731fb25215a7488bb0463bd2c8d1fb16?sid=e7bd52c6-2f17-454e-991e-176c847de424" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen />
-
----
-
-## Step-by-step reinstallation
+## Reinstall in five steps
 
 <Steps>
-  <Step title="Log in to your control panel">
-    Go to your [VPS Management Portal](https://manage.edisglobal.com/clientarea.php) and open **Services → My Services**.
+  <Step title="Open the VPS you want to reinstall">
+    Sign in to the [VPS Management Portal](https://manage.edisglobal.com/clientarea.php), open **Services → My Services**, and select your VPS. Check its IP address before continuing.
   </Step>
-  <Step title="Locate your VPS">
-    Select the VPS you want to reinstall.
-  </Step>
-  <Step title="Click “Reinstall OS”">
-    Select the operating-system family, then its version. Review the optional SSH public-key field where available and set a new password.\
-    This will be your Linux **root** or Windows **Administrator** password.
+  <Step title="Click Reinstall OS">
+    Find **Reinstall OS** in the server management controls.
 
-    > ⚠️ **Note:** EDIS Global doesn't send a confirmation email when you reinstall. Keep your new password safe!
+    <Frame caption="Open Reinstall OS from your VPS management page.">
+      <img src="/assets/vps-reinstall-os-button.webp" alt="VPS server management controls with the Reinstall OS button highlighted" />
+    </Frame>
   </Step>
-  <Step title="Start installation">
-    Once you have checked the selected VPS, saved your new password and backed up your data, click **Start installation**. Wait for the process to finish before reconnecting.
+  <Step title="Choose your operating system">
+    Select a Linux distribution or Windows Server, then choose the version you want. The [available operating systems](/vps-management/os-availability) guide explains the image choices.
+
+    For Linux, you can also add an **SSH public key** where the option is available.
+  </Step>
+  <Step title="Set and save your new password">
+    Choose a strong password and save it securely. It will be the **root** password for Linux or the **Administrator** password for Windows.
+
+    <Note>
+      **No new credentials email is sent after reinstallation.** Keep the password you set here so you can sign in when setup finishes.
+    </Note>
+  </Step>
+  <Step title="Start the installation">
+    Check your selected VPS and operating system, make sure your backups are safe, and confirm that you have saved the new password. Click **Start the installation** and review any final confirmation shown.
+
+    Leave the VPS running while the automated setup completes.
   </Step>
 </Steps>
 
-<Frame caption="The password is masked in this example.">
-  <img src="/images/portal-reinstall-dialog.png" alt="Reinstall OS dialog with operating-system selection and Start installation highlighted" style={{ maxWidth: "520px", margin: "0 auto" }} />
-</Frame>
+## Wait for setup, then reconnect
 
+Installation takes longer than the walkthrough video. These are typical times, not a countdown or guarantee:
 
----
+| Operating system | Typical installation time | Connect when ready | Username |
+| --- | --- | --- | --- |
+| Linux | About 5 minutes | [SSH](/getting-started/linux-secure-shell-ssh), TCP port 22 | `root` |
+| Windows | About 15 minutes | [Remote Desktop](/getting-started/windows-remote-desktop), TCP port 3389 | `Administrator` |
 
-## Installation time and port behavior
-
-Allow the automated setup to finish before connecting. Typical installation times are:
-
-<Columns cols={2}>
-  <Card title="Linux" icon="terminal">
-    <div style={{ display: "flex", alignItems: "baseline", gap: "8px", margin: "8px 0 16px" }}>
-      <span style={{ fontSize: "2.5rem", lineHeight: 1.1, fontWeight: 700, color: "#F96002" }}>≈ 5</span>
-      <span>minutes</span>
-    </div>
-
-    **SSH · TCP port 22**
-
-    Unavailable during installation.
-  </Card>
-  <Card title="Windows" icon="desktop">
-    <div style={{ display: "flex", alignItems: "baseline", gap: "8px", margin: "8px 0 16px" }}>
-      <span style={{ fontSize: "2.5rem", lineHeight: 1.1, fontWeight: 700, color: "#F96002" }}>≈ 15</span>
-      <span>minutes</span>
-    </div>
-
-    **Remote Desktop · TCP port 3389**
-
-    Unavailable during installation.
-  </Card>
-</Columns>
-
-These times are approximate. SSH or RDP being unavailable while setup runs is expected and does not, by itself, mean the installation has failed.
+SSH and Remote Desktop are unavailable during installation. A connection failure while setup runs is expected and does not, by itself, mean the installation has failed.
 
 <Warning>
-  **Do not power off, reboot, or start another reinstall while installation is in progress.** Interrupting setup can leave the operating system incomplete.
+  **Do not power off, reboot or start another reinstall while setup is in progress.** Interrupting installation can leave the operating system incomplete.
 </Warning>
 
-Once setup finishes, connect using [SSH for Linux](/getting-started/linux-secure-shell-ssh) or [Remote Desktop for Windows](/getting-started/windows-remote-desktop), with the password you chose during reinstallation. EDIS Global doesn't send a new credentials email.
+Once setup finishes, connect using your **existing VPS IP address** and the **new password you saved**.
 
 <Tip>
-  Reinstalling Linux can change its SSH host key. If your client reports **“REMOTE HOST IDENTIFICATION HAS CHANGED”**, follow the [host-key verification steps](/getting-started/linux-secure-shell-ssh#remote-host-identification-has-changed) before accepting the new key.
+  A Linux reinstall can change the server's SSH host key. If you see **“REMOTE HOST IDENTIFICATION HAS CHANGED”**, follow the [host-key verification steps](/getting-started/linux-secure-shell-ssh#remote-host-identification-has-changed) before accepting the new key.
 </Tip>
 
----
+## Common questions
 
-## Installation via Cloud-Init
+<AccordionGroup>
+  <Accordion title="Can I change my operating system later, free of charge?">
+    Yes. Your OS selection at checkout is only the initial installation. Use **Reinstall OS** to choose another available distribution or version without purchasing a new VPS. Every reinstall erases the existing system and its data.
 
-If you prefer to use your **own operating system image**, EDIS Global also supports installations via **Cloud-Init**.\
-This method is ideal for advanced users who want to **bring their own (BYO) image**, such as a custom or pre-built `.qcow2` file. Cloud-Init user-data then configures the image automatically on first boot.
-
-<Note>
-  Use **Cloud-Init** when you need to:\
-  • deploy a custom or pre-configured operating system image\
-  • automate user creation, SSH keys, or initial setup commands\
-  • maintain full control over your server’s image and configuration
-
-  If you just need a clean Linux or Windows environment, the **Reinstall OS** option is simpler and faster.
-</Note>
-
-<CtaButton label="OS installation via Cloud-Init" link="/advanced-setup-guides/installing-a-vps-using-cloud-init" />
+    Windows licensing and system requirements apply separately. A paid Windows licence is not included.
+  </Accordion>
+  <Accordion title="Will my IP addresses change?">
+    No. Your VPS keeps its existing IP addresses after reinstallation. Use the same IP address when reconnecting with SSH or Remote Desktop.
+  </Accordion>
+  <Accordion title="Can I install my own image or automate the initial setup?">
+    Use [Cloud-Init installation](/advanced-setup-guides/installing-a-vps-using-cloud-init) for a compatible custom image and automated first-boot configuration, such as users, SSH keys and setup commands. For a standard Linux or Windows image, follow the Reinstall OS steps above.
+  </Accordion>
+</AccordionGroup>
