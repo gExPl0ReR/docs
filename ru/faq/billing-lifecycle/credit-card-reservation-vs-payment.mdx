@@ -4,6 +4,8 @@ sidebarTitle: "Резервирование и списание"
 description: "Чем временное резервирование средств на банковской карте отличается от завершённого платежа и как эти операции отражаются в доступном остатке и выписке."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 ## Чем резервирование отличается от списания? {#understanding-payment-reservations-vs-captured-payments}
 
 <Frame caption="Резервирование временно блокирует средства на карте. Только успешное списание завершает платёж.">
@@ -13,6 +15,35 @@ description: "Чем временное резервирование средс�
 Во время оплаты может истечь время ожидания ответа. Часто это связано с нестабильным интернет-соединением или подключением через VPN. Если это происходит при оплате картой, завершается только **первый этап** платежа — **резервирование**. Сумма временно блокируется на карте, но фактически не списывается.
 
 **Второй этап**, который называется **списанием (capture)**, завершает платёж. Однако в описанной ситуации соединение было прервано, сеанс перестал действовать или вы обновили страницу и начали оплату заново. В результате сумма осталась зарезервированной, а платёж не был завершён.
+
+## Посмотрите видеоинструкцию {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-payment-and-account-credit-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-payment-and-account-credit-RU-Poster.jpg"
+      label="Оплатили, но счёт не оплачен? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-payment-and-account-credit-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:01"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-payment-and-account-credit-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-payment-and-account-credit-EN-Poster.jpg"
+      label="Paid, but the invoice is unpaid? — English"
+      captions="/videos/support-20261203/EDIS-Global-payment-and-account-credit-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:48"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
 
 ---
 

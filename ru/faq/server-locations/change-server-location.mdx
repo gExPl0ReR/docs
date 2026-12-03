@@ -4,11 +4,46 @@ sidebarTitle: "Изменить локацию сервера"
 description: "Бесплатная смена локации VPS в течение 24 часов: замена сервера с новыми реквизитами доступа и IP. Что происходит с данными и правом на возврат."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 ## Как происходит смена локации VPS {#how-a-vps-location-change-works}
 
 IP-адреса и ресурсы VPS привязаны к конкретной серверной локации. Поэтому EDIS Global не может физически перенести существующий VPS в другой регион.
 
 При одобренной смене локации мы **удаляем исходный VPS и создаём совершенно новый VPS** в другой доступной локации EDIS Global по вашему выбору. Это замена, **а не перенос существующего сервиса**. Данные, установленное ПО и настройки не переносятся.
+
+<Warning>
+  До запроса смены локации сделайте резервную копию. Исходный VPS удаляется, его данные не переносятся.
+</Warning>
+
+## Посмотрите видеоинструкцию {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU-Poster.jpg"
+      label="Заменить IP или сменить локацию? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:39"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN-Poster.jpg"
+      label="Change IP or move location? — English"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="2:27"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
 
 ## Бесплатная смена локации в течение 24 часов {#free-location-change-within-24-hours}
 

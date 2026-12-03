@@ -3,6 +3,8 @@ title: "Change IP address"
 description: "How to change your VPS IP address. EDIS Global offers a free change within 24 hours of service delivery; after that period a small service fee applies per IP."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 import { CtaButton } from "/snippets/cta-button.mdx";
 
 ## How to change your IP address
@@ -12,6 +14,39 @@ import { CtaButton } from "/snippets/cta-button.mdx";
 You are eligible for one **free change of your primary IPv4 address** if you request it within the first 24 hours after the VPS is delivered.
 
 Changing the IP address keeps the same VPS service, server location, plan, and billing cycle.
+
+<Warning>
+  Changing your primary IP immediately disconnects the old address. Keep VNC access available. Reinstalling to apply the new IP erases the VPS data; use manual network configuration if you need to preserve it.
+</Warning>
+
+## Watch the walkthrough {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN-Poster.jpg"
+      label="Change IP or move location? — English"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="2:27"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU-Poster.jpg"
+      label="Заменить IP или сменить локацию? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:39"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
 
 <Info>
   **The portal shows the recycle icon beside Primary IPv4 only during the first 24 hours after service delivery.** It normally disappears when this free-change window ends. This is different from the refresh icon in the paid Bespoke selector described below. After that, use the [paid IP change options below](#ip-change-after-24-hours).
