@@ -1517,6 +1517,18 @@
     {
       "source": "/handling-blocked-cryptocurrency-payments-cryptomus",
       "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help"
+    },
+    {
+      "source": "/vps-management/vps-management-portalvps",
+      "destination": "/vps-management/vps-management-portal"
+    },
+    {
+      "source": "/documentation/faq/ip-addresses/ping-pe-connectivity-check",
+      "destination": "/faq/ip-addresses/ping-pe-connectivity-check"
+    },
+    {
+      "source": "/advanced-setup-guides/registering-and-assigning-a-domain-to-your-vpslog-in",
+      "destination": "/advanced-setup-guides/registering-and-assigning-a-domain-to-your-vps"
     }
   ],
   "metadata": {
