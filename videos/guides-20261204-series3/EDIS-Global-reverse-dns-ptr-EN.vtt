@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.420
+A PTR record maps an IP address to a hostname.
+
+00:00:05.260 --> 00:00:07.440
+Open your VPS in the EDIS Global portal.
+
+00:00:08.220 --> 00:00:12.520
+On Server Information, select Reverse DNS in the Server
+management panel.
+
+00:00:13.320 --> 00:00:15.300
+Use a hostname under a domain you control.
+
+00:00:16.080 --> 00:00:20.660
+For IPv4, enter the full hostname beside the correct address
+and click set.
+
+00:00:21.300 --> 00:00:26.800
+For IPv6, complete the allocated prefix in the address field,
+enter the hostname and
+
+00:00:26.800 --> 00:00:30.300
+click add. Check the combined IPv6 address carefully.
+
+00:00:31.080 --> 00:00:34.940
+Saved rows can then be updated with set or removed with unset.
+
+00:00:35.620 --> 00:00:41.200
+Adding a PTR does not create an A or AAAA record, and does not
+configure the address
+
+00:00:41.200 --> 00:00:42.320
+in your operating system.
+
+00:00:42.960 --> 00:00:47.400
+For matching forward and reverse DNS, set the hostname to the
+same address at your
+
+00:00:47.400 --> 00:00:48.520
+domain’s DNS provider.
+
+00:00:49.360 --> 00:00:52.120
+Look up the PTR from a terminal using your own address.
+
+00:00:52.840 --> 00:00:54.980
+The response should return the hostname you saved.
+
+00:00:54.980 --> 00:01:00.120
+If you see the old name or no record immediately after saving,
+check the exact
+
+00:01:00.120 --> 00:01:02.520
+address and allow cached answers to expire.
+
+00:01:02.520 --> 00:01:06.280
+A PTR change does not change your VPS location.

@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.540
+EDIS Global does not generally block incoming or outgoing
+ports.
+
+00:00:05.360 --> 00:00:08.780
+For most services, you configure access inside your VPS.
+
+00:00:09.680 --> 00:00:12.960
+Outbound SMTP on port twenty-five has a separate policy.
+
+00:00:14.060 --> 00:00:17.820
+First check that your application is running and listening on
+the intended address
+
+00:00:17.820 --> 00:00:18.440
+and port.
+
+00:00:19.080 --> 00:00:21.940
+Check the listening ports with the command for your operating
+system.
+
+00:00:22.600 --> 00:00:25.340
+Opening a firewall port does not start an application.
+
+00:00:26.120 --> 00:00:31.680
+Confirm the application uses the expected TCP or UDP protocol,
+and review its bind
+
+00:00:31.680 --> 00:00:33.240
+address as well as the port number.
+
+00:00:34.020 --> 00:00:38.620
+On Debian or Ubuntu, review existing UFW rules before changing
+them.
+
+00:00:39.160 --> 00:00:44.320
+Allow your actual SSH port before enabling the firewall, and
+prepare VNC access.
+
+00:00:44.900 --> 00:00:46.580
+Add the required application rules.
+
+00:00:47.360 --> 00:00:49.900
+On Windows, use Windows Defender Firewall.
+
+00:00:50.400 --> 00:00:53.180
+Review IPv4 and IPv6 access.
+
+00:00:53.840 --> 00:00:56.480
+Keep the original session open while testing a new login.
+
+00:00:56.480 --> 00:00:59.120
+Then test the application from another machine.
+
+00:00:59.820 --> 00:01:03.520
+If it works from one network but not another, compare the
+routes and local
+
+00:01:03.520 --> 00:01:09.280
+restrictions. Send support the source, destination, port, time
+and exact error.

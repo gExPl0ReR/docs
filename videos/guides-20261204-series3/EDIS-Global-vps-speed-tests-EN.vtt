@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.820
+Run the speed test inside the VPS you want to measure.
+
+00:00:04.620 --> 00:00:07.120
+A test on your own computer measures a different connection.
+
+00:00:08.060 --> 00:00:12.280
+Use the official Ookla command-line tool on Linux or the
+official Speedtest
+
+00:00:12.280 --> 00:00:15.840
+application on Windows, following the installation links in
+the article.
+
+00:00:16.700 --> 00:00:20.100
+The automatically selected test server may not support high
+throughput.
+
+00:00:20.900 --> 00:00:24.880
+On Linux, list the available servers and choose a suitable
+nearby endpoint.
+
+00:00:25.700 --> 00:00:28.760
+On Windows, select the displayed server name to choose
+another.
+
+00:00:29.400 --> 00:00:32.760
+Compare several nearby servers rather than relying on one
+result.
+
+00:00:33.580 --> 00:00:36.960
+A speed test measures the path to that endpoint at that time.
+
+00:00:37.620 --> 00:00:41.260
+The endpoint, route and VPS workload can affect the result.
+
+00:00:42.060 --> 00:00:46.320
+A high-capacity network port is not a promise that every
+internet destination will
+
+00:00:46.320 --> 00:00:47.380
+deliver the same speed.
+
+00:00:48.000 --> 00:00:49.420
+Compare like-for-like tests.
+
+00:00:50.340 --> 00:00:56.100
+If results remain unexpectedly low, save the VPS address, test
+server, UTC timestamp
+
+00:00:56.100 --> 00:01:01.420
+and complete result. Check whether the VPS traffic allowance
+has been exhausted, and
+
+00:01:01.420 --> 00:01:05.860
+compare another endpoint. Include these details when asking
+support to investigate.

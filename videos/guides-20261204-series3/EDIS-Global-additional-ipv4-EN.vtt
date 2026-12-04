@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.820
+To add an IPv4 address, open your VPS, select Configurable
+Options, then Upgrade
+
+00:00:06.820 --> 00:00:12.440
+Resources. Change Additional IPs and compare the current and
+new quantities.
+
+00:00:13.620 --> 00:00:19.460
+The recycle icon beside Primary IPv4 replaces the primary
+address; it does not add
+
+00:00:19.460 --> 00:00:20.000
+another one.
+
+00:00:20.940 --> 00:00:24.300
+Leave other resources at No Change unless you intend to
+upgrade them.
+
+00:00:25.020 --> 00:00:26.900
+Review the amount and complete the order.
+
+00:00:27.700 --> 00:00:28.660
+Pay the generated invoice.
+
+00:00:28.660 --> 00:00:34.180
+After payment is confirmed, the assigned addresses are
+supplied by email and in
+
+00:00:34.180 --> 00:00:34.500
+the portal.
+
+00:00:35.540 --> 00:00:39.480
+On Server Information, Primary IP identifies the main address.
+
+00:00:40.360 --> 00:00:44.260
+Assigned IPs includes that primary address as well as
+additional ones.
+
+00:00:45.100 --> 00:00:50.160
+Three assigned IPv4 addresses therefore means one primary and
+two additional
+
+00:00:50.160 --> 00:00:54.160
+addresses. Use Network Info for your exact settings.
+
+00:00:55.020 --> 00:00:57.900
+Provisioning does not add the address inside your operating
+system.
+
+00:00:57.900 --> 00:01:01.680
+Keep the primary address and add only your assigned addresses.
+
+00:01:02.660 --> 00:01:07.980
+Use the network manager your system actually runs, such as
+Netplan or ifupdown.
+
+00:01:07.980 --> 00:01:11.580
+Do not copy example prefixes or restart networking blindly.
+
+00:01:12.540 --> 00:01:14.880
+Keep console access and verify the service.

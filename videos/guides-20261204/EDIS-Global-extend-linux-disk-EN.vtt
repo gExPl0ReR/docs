@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.760
+A larger virtual disk does not automatically enlarge your
+Linux filesystem.
+
+00:00:05.760 --> 00:00:10.880
+This video covers a simple, unencrypted ext4 partition
+followed directly by free
+
+00:00:10.880 --> 00:00:16.160
+space. LVM, encryption or intervening partitions need their
+own procedure.
+
+00:00:17.060 --> 00:00:20.720
+Create a verified backup and allow downtime before modifying
+storage.
+
+00:00:21.760 --> 00:00:26.180
+After upgrade confirmation, shut down Linux and power the VPS
+off and on.
+
+00:00:26.180 --> 00:00:31.700
+Enable VNC, mount the documented SystemRescue ISO and select
+the
+
+00:00:31.700 --> 00:00:32.720
+option to boot from it.
+
+00:00:33.220 --> 00:00:35.300
+Open the console and start the rescue environment.
+
+00:00:36.200 --> 00:00:39.740
+Your normal operating system and applications are stopped
+during this procedure.
+
+00:00:40.580 --> 00:00:45.720
+Run lsblk minus f to identify the actual disk and filesystem.
+
+00:00:45.720 --> 00:00:50.040
+Open GParted in the rescue environment; use startx if you need
+its graphical
+
+00:00:50.040 --> 00:00:55.240
+desktop. Confirm the target partition is unmounted and free
+space is directly after
+
+00:00:55.240 --> 00:00:59.100
+it. Never assume that your root partition has the same name as
+a screenshot.
+
+00:01:00.020 --> 00:01:04.500
+For this simple layout, right-click the target partition and
+choose Resize or Move.
+
+00:01:05.260 --> 00:01:08.880
+Extend its end into the adjacent free space without changing
+its start.
+
+00:01:09.600 --> 00:01:11.640
+Review the queued operation and apply it.
+
+00:01:12.100 --> 00:01:17.000
+Let GParted finish. Do not interrupt the VPS while the
+partition and filesystem are
+
+00:01:17.000 --> 00:01:17.440
+being updated.
+
+00:01:18.320 --> 00:01:21.520
+If another partition blocks expansion, stop this simple
+procedure.
+
+00:01:22.080 --> 00:01:26.520
+The full guide has a separate confirmed-swap example,
+including updating a changed
+
+00:01:26.520 --> 00:01:31.660
+swap identifier. Do not apply that example to an EFI, boot or
+data partition.
+
+00:01:32.340 --> 00:01:34.920
+Choose instructions matching your actual storage layout.
+
+00:01:35.600 --> 00:01:38.540
+Unmount the rescue ISO and boot from the virtual disk.
+
+00:01:39.040 --> 00:01:44.540
+Check filesystem size with df minus h capital T, inspect the
+layout again, and test
+
+00:01:44.540 --> 00:01:47.460
+applications. Verify swap if it was changed.
+
+00:01:47.940 --> 00:01:51.620
+When normal access works, close the console and disable VNC.

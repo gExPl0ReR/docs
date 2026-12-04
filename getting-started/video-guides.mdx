@@ -1,53 +1,356 @@
 ---
 title: "Video guides"
 sidebarTitle: "Video guides"
-description: "Watch eight VPS tutorials in English and Russian: installation, connections, IP changes, geolocation, cancellation, Windows recovery and payments."
-keywords: ["VPS", "video guides", "видеоинструкции", "EDIS Global"]
+description: "Find VPS video tutorials by topic: setup, networking, billing and security. Watch in English or Russian and open the matching step-by-step article."
+keywords: ["VPS", "video guides", "видеоинструкции", "SSH", "billing", "network", "EDIS Global"]
 ---
 
-Explore eight EDIS Global VPS tutorials, with **English** and **Русский** narration and captions. Choose a topic to open its video and written guide. Use the language selector for translated articles; the five support guides also offer both video languages in tabs.
+Choose from **46 video guides**, each available in **English and Russian**. Search by a topic such as SSH, VAT, payment or IPv4, or select a category. Each card opens the matching article with its video.
 
+import { VideoGuideFilter } from "/snippets/video-guide-filter.jsx";
+
+<VideoGuideFilter language="en" />
+
+<div className="video-guide-grid">
 <Columns cols={2}>
-  <Card title="Cannot connect to your VPS?" img="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN-Poster.jpg" href="/vps-management/understanding-vps-status#watch-the-walkthrough" cta="Watch and read">
+<div className="video-guide-entry" data-category="start" data-search="Check VPS status, SSH or Remote Desktop, console access and the evidence to send support. English 2:00 · Русский 2:27">
+<Card title="Cannot connect to your VPS?" img="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN-Poster.jpg" href="/vps-management/understanding-vps-status#watch-the-walkthrough" cta="Watch and read">
     Check VPS status, SSH or Remote Desktop, console access and the evidence to send support.
 
     English 2:00 · Русский 2:27
   </Card>
-  <Card title="Change IP or move location?" img="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN-Poster.jpg" href="/faq/ip-addresses/change-ip-address#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="network" data-search="Understand IP changes, manual network configuration and replacing a VPS in another location. English 2:27 · Русский 2:39">
+<Card title="Change IP or move location?" img="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN-Poster.jpg" href="/faq/ip-addresses/change-ip-address#watch-the-walkthrough" cta="Watch and read">
     Understand IP changes, manual network configuration and replacing a VPS in another location.
 
     English 2:27 · Русский 2:39
   </Card>
-  <Card title="Cancel a VPS and request a refund" img="/videos/support-20261203/EDIS-Global-cancellation-and-refunds-EN-Poster.jpg" href="/faq/billing-lifecycle/cancellation-and-refund-policy#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="Choose when the VPS stops, check refund eligibility and submit a separate refund request. English 1:56 · Русский 2:05">
+<Card title="Cancel a VPS and request a refund" img="/videos/support-20261203/EDIS-Global-cancellation-and-refunds-EN-Poster.jpg" href="/faq/billing-lifecycle/cancellation-and-refund-policy#watch-the-walkthrough" cta="Watch and read">
     Choose when the VPS stops, check refund eligibility and submit a separate refund request.
 
     English 1:56 · Русский 2:05
   </Card>
-  <Card title="Recover your Windows password" img="/videos/support-20261203/EDIS-Global-windows-password-recovery-EN-Poster.jpg" href="/vps-management/reset-windows-admin-password#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="start" data-search="Use the Password Reset Helper for a local Windows account and secure it afterwards. English 3:04 · Русский 3:24">
+<Card title="Recover your Windows password" img="/videos/support-20261203/EDIS-Global-windows-password-recovery-EN-Poster.jpg" href="/vps-management/reset-windows-admin-password#watch-the-walkthrough" cta="Watch and read">
     Use the Password Reset Helper for a local Windows account and secure it afterwards.
 
     English 3:04 · Русский 3:24
   </Card>
-  <Card title="Paid, but the invoice is unpaid?" img="/videos/support-20261203/EDIS-Global-payment-and-account-credit-EN-Poster.jpg" href="/faq/billing-lifecycle/pay-invoices-from-credit-balance#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="Apply account credit to an existing invoice and distinguish a card hold from a payment. English 1:48 · Русский 2:01">
+<Card title="Paid, but the invoice is unpaid?" img="/videos/support-20261203/EDIS-Global-payment-and-account-credit-EN-Poster.jpg" href="/faq/billing-lifecycle/pay-invoices-from-credit-balance#watch-the-walkthrough" cta="Watch and read">
     Apply account credit to an existing invoice and distinguish a card hold from a payment.
 
     English 1:48 · Русский 2:01
   </Card>
-  <Card title="Reinstall Linux" img="/videos/vps-reinstall-linux-20261202.jpg" href="/vps-management/autoinstall-reinstall-install-vps-linux-windows#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="start" data-search="Select the Linux tab to choose an OS image, save your new root password and reconnect over SSH. English 1:22 · Русский 1:16">
+<Card title="Reinstall Linux" img="/videos/vps-reinstall-linux-20261202.jpg" href="/vps-management/autoinstall-reinstall-install-vps-linux-windows#watch-the-walkthrough" cta="Watch and read">
     Select the Linux tab to choose an OS image, save your new root password and reconnect over SSH.
 
     English 1:22 · Русский 1:16
   </Card>
-  <Card title="Reinstall Windows" img="/videos/vps-reinstall-windows-20261202.jpg" href="/vps-management/autoinstall-reinstall-install-vps-linux-windows#watch-the-walkthrough" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="start" data-search="Select the Windows tab to install Windows, save your Administrator password and prepare for Remote Desktop. English 1:16 · Русский 1:14">
+<Card title="Reinstall Windows" img="/videos/vps-reinstall-windows-20261202.jpg" href="/vps-management/autoinstall-reinstall-install-vps-linux-windows#watch-the-walkthrough" cta="Watch and read">
     Select the Windows tab to install Windows, save your Administrator password and prepare for Remote Desktop.
 
     English 1:16 · Русский 1:14
   </Card>
-  <Card title="Why does an IP lookup show the wrong country?" img="/videos/ip-geolocation-en-20261203.jpg" href="/faq/ip-addresses/ip-location-incorrect-on-whatismyipaddresscom" cta="Watch and read">
+</div>
+<div className="video-guide-entry" data-category="network" data-search="Compare geolocation databases and understand why lookup results can differ, using a recorded October 2024 example. English 0:55 · Русский 0:59">
+<Card title="Why does an IP lookup show the wrong country?" img="/videos/ip-geolocation-en-20261203.jpg" href="/faq/ip-addresses/ip-location-incorrect-on-whatismyipaddresscom" cta="Watch and read">
     Compare geolocation databases and understand why lookup results can differ, using a recorded October 2024 example.
 
     English 0:55 · Русский 0:59
   </Card>
-</Columns>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="billing-workflow VPS billing: payment, suspension and deletion Оплата VPS: счета, приостановка и удаление Your renewal timeline · When your card is charged · Late payment">
+<Card title="VPS billing: payment, suspension and deletion" img="/videos/guides-20261204/EDIS-Global-billing-workflow-EN-Poster.jpg" href="/faq/billing-lifecycle/automated-vps-billing-workflow#video-billing-workflow" cta="Watch and read">
+  Your renewal timeline · When your card is charged · Late payment
 
-For a location change, also see [replacing your VPS in another location](/faq/server-locations/change-server-location#watch-the-walkthrough). To stop a service, follow the [cancellation steps in the portal](/faq/billing-lifecycle/cancel-a-service#watch-the-walkthrough).
+  English 1:43 · Русский 1:41
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="eu-vat EU VAT, simply explained НДС в ЕС: простое объяснение Your billing country matters · Customers in Cyprus · Customers elsewhere in the EU">
+<Card title="EU VAT, simply explained" img="/videos/guides-20261204/EDIS-Global-eu-vat-EN-Poster.jpg" href="/faq/billing-lifecycle/eu-vat-explained-if-and-how-much#video-eu-vat" cta="Watch and read">
+  Your billing country matters · Customers in Cyprus · Customers elsewhere in the EU
+
+  English 1:11 · Русский 1:11
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="paypal-subscriptions How PayPal subscriptions work Как работают подписки PayPal You authorise the schedule · The subscription is separate · Manage it in PayPal">
+<Card title="How PayPal subscriptions work" img="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-EN-Poster.jpg" href="/faq/billing-lifecycle/paypal-subscriptions-explained#video-paypal-subscriptions" cta="Watch and read">
+  You authorise the schedule · The subscription is separate · Manage it in PayPal
+
+  English 1:09 · Русский 1:11
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="vps-autorenew VPS renewal and automatic payments Продление VPS и автоматическая оплата Renewal starts automatically · How the invoice is paid · Renew earlier if you prefer">
+<Card title="VPS renewal and automatic payments" img="/videos/guides-20261204/EDIS-Global-vps-autorenew-EN-Poster.jpg" href="/faq/billing-lifecycle/how-vps-renewals-work#video-vps-autorenew" cta="Watch and read">
+  Renewal starts automatically · How the invoice is paid · Renew earlier if you prefer
+
+  English 1:13 · Русский 1:09
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="accidental-renewal Renewed by mistake? Request account credit Случайное продление: запрос средств на баланс Act promptly · Cancel the correct service · Send a complete request">
+<Card title="Renewed by mistake? Request account credit" img="/videos/guides-20261204/EDIS-Global-accidental-renewal-EN-Poster.jpg" href="/faq/billing-lifecycle/accidental-renewal-convert-payment-to-credit#video-accidental-renewal" cta="Watch and read">
+  Act promptly · Cancel the correct service · Send a complete request
+
+  English 1:02 · Русский 1:02
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="payment-methods Choose a payment method Выберите способ оплаты Start with your invoice · Choose the correct crypto option · Direct Debit is invitation-only">
+<Card title="Choose a payment method" img="/videos/guides-20261204/EDIS-Global-payment-methods-EN-Poster.jpg" href="/faq/billing-lifecycle/accepted-payment-methods#video-payment-methods" cta="Watch and read">
+  Start with your invoice · Choose the correct crypto option · Direct Debit is invitation-only
+
+  English 1:12 · Русский 1:13
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="crypto-payments Pay a VPS invoice with cryptocurrency Оплата VPS криптовалютой Open the current checkout · Match currency and network · Send the exact requested amount">
+<Card title="Pay a VPS invoice with cryptocurrency" img="/videos/guides-20261204/EDIS-Global-crypto-payments-EN-Poster.jpg" href="/faq/billing-lifecycle/cryptocurrency-payments#video-crypto-payments" cta="Watch and read">
+  Open the current checkout · Match currency and network · Send the exact requested amount
+
+  English 1:46 · Русский 1:46
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="manage-cancellations Changed your mind? Manage a VPS cancellation Передумали? Управление отменой VPS Find the cancellation · Check the correct VPS · After termination">
+<Card title="Changed your mind? Manage a VPS cancellation" img="/videos/guides-20261204/EDIS-Global-manage-cancellations-EN-Poster.jpg" href="/faq/billing-lifecycle/manage-cancellation-requests#video-manage-cancellations" cta="Watch and read">
+  Find the cancellation · Check the correct VPS · After termination
+
+  English 1:29 · Русский 1:23
+</Card>
+</div>
+<div className="video-guide-entry" data-category="billing" data-search="reservation-vs-capture Card reservation or completed payment? Резервирование или завершённый платёж? A hold can look like a payment · Capture completes the payment · Release and refund are different">
+<Card title="Card reservation or completed payment?" img="/videos/guides-20261204/EDIS-Global-reservation-vs-capture-EN-Poster.jpg" href="/faq/billing-lifecycle/credit-card-reservation-vs-payment#video-reservation-vs-capture" cta="Watch and read">
+  A hold can look like a payment · Capture completes the payment · Release and refund are different
+
+  English 1:09 · Русский 1:05
+</Card>
+</div>
+<div className="video-guide-entry" data-category="security" data-search="reporting-abuse How to report abuse Как сообщить о нарушении Send a useful report · Identify what happened · Attach relevant evidence">
+<Card title="How to report abuse" img="/videos/guides-20261204/EDIS-Global-reporting-abuse-EN-Poster.jpg" href="/reporting-abuse#video-reporting-abuse" cta="Watch and read">
+  Send a useful report · Identify what happened · Attach relevant evidence
+
+  English 1:15 · Русский 1:17
+</Card>
+</div>
+<div className="video-guide-entry" data-category="security" data-search="responding-to-abuse Received an abuse notice? What to do Получили уведомление о нарушении? Read the notice promptly · Stop the activity and investigate · Reply with what you changed">
+<Card title="Received an abuse notice? What to do" img="/videos/guides-20261204/EDIS-Global-responding-to-abuse-EN-Poster.jpg" href="/responding-to-abuse-complaints#video-responding-to-abuse" cta="Watch and read">
+  Read the notice promptly · Stop the activity and investigate · Reply with what you changed
+
+  English 1:09 · Русский 1:13
+</Card>
+</div>
+<div className="video-guide-entry" data-category="security" data-search="aup-explained Our Acceptable Use Policy, explained Правила допустимого использования Use your VPS responsibly · Activities we do not host · Protect people and systems">
+<Card title="Our Acceptable Use Policy, explained" img="/videos/guides-20261204/EDIS-Global-aup-explained-EN-Poster.jpg" href="/getting-started/acceptable-use-policy#video-aup-explained" cta="Watch and read">
+  Use your VPS responsibly · Activities we do not host · Protect people and systems
+
+  English 1:40 · Русский 1:39
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="upgrade-resources Activate a RAM or CPU upgrade Активация дополнительных RAM и CPU Order for the correct VPS · Wait for processing · Perform a proper power cycle">
+<Card title="Activate a RAM or CPU upgrade" img="/videos/guides-20261204/EDIS-Global-upgrade-resources-EN-Poster.jpg" href="/faq/upgrades-downgrades/upgrade-resources#video-upgrade-resources" cta="Watch and read">
+  Order for the correct VPS · Wait for processing · Perform a proper power cycle
+
+  English 1:15 · Русский 1:19
+</Card>
+</div>
+<div className="video-guide-entry" data-category="network" data-search="traffic-pool Traffic exhausted? Restore full speed Трафик закончился? Восстановите скорость Check your allowance · Why the connection becomes slow · Assign traffic to this VPS">
+<Card title="Traffic exhausted? Restore full speed" img="/videos/guides-20261204/EDIS-Global-traffic-pool-EN-Poster.jpg" href="/faq/traffic-bandwidth/traffic-pool#video-traffic-pool" cta="Watch and read">
+  Check your allowance · Why the connection becomes slow · Assign traffic to this VPS
+
+  English 1:27 · Русский 1:36
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="extend-windows-disk Use added disk space in Windows Использование дополнительного диска в Windows A larger disk is not a larger volume · Activate and inspect · Extend the existing volume">
+<Card title="Use added disk space in Windows" img="/videos/guides-20261204/EDIS-Global-extend-windows-disk-EN-Poster.jpg" href="/advanced-setup-guides/extend-hard-drive-windows-guide#video-extend-windows-disk" cta="Watch and read">
+  A larger disk is not a larger volume · Activate and inspect · Extend the existing volume
+
+  English 1:22 · Русский 1:33
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="extend-linux-disk Extend a Linux partition after an upgrade Расширение раздела Linux после обновления Check the layout before changing it · Boot the rescue environment · Identify the real partition">
+<Card title="Extend a Linux partition after an upgrade" img="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN-Poster.jpg" href="/advanced-setup-guides/manually-resize-disk-after-plan-upgrade-on-live-linux-systems#video-extend-linux-disk" cta="Watch and read">
+  Check the layout before changing it · Boot the rescue environment · Identify the real partition
+
+  English 1:52 · Русский 1:56
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="linux-password-recovery Reset a forgotten Linux root password Сброс забытого пароля root в Linux Recover the existing installation · Start the recovery helper · Set and confirm the password">
+<Card title="Reset a forgotten Linux root password" img="/videos/guides-20261204/EDIS-Global-linux-password-recovery-EN-Poster.jpg" href="/vps-management/reset-root-password-linux#video-linux-password-recovery" cta="Watch and read">
+  Recover the existing installation · Start the recovery helper · Set and confirm the password
+
+  English 1:29 · Русский 1:34
+</Card>
+</div>
+<div className="video-guide-entry" data-category="network" data-search="configure-ubuntu-ip Configure a new IP address in Ubuntu Настройка нового IP-адреса в Ubuntu Prepare the console and assigned values · Find the active interface · Edit only the relevant values">
+<Card title="Configure a new IP address in Ubuntu" img="/videos/guides-20261204/EDIS-Global-configure-ubuntu-ip-EN-Poster.jpg" href="/vps-management/manually-change-the-ip-address-in-ubuntu-versions-1804-to-2404#video-configure-ubuntu-ip" cta="Watch and read">
+  Prepare the console and assigned values · Find the active interface · Edit only the relevant values
+
+  English 1:35 · Русский 1:38
+</Card>
+</div>
+<div className="video-guide-entry" data-category="network" data-search="configure-windows-ip Configure a new IP address in Windows Настройка нового IP-адреса в Windows Keep console access available · Open the network adapter · Enter your assigned settings">
+<Card title="Configure a new IP address in Windows" img="/videos/guides-20261204/EDIS-Global-configure-windows-ip-EN-Poster.jpg" href="/vps-management/how-to-change-ip-address-in-windows-server#video-configure-windows-ip" cta="Watch and read">
+  Keep console access available · Open the network adapter · Enter your assigned settings
+
+  English 1:32 · Русский 1:30
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="first-ssh-login Your first SSH login to a Linux VPS Первое SSH-подключение к Linux VPS Use the VPS credentials · Open your local terminal · Verify the server identity">
+<Card title="Your first SSH login to a Linux VPS" img="/videos/guides-20261204/EDIS-Global-first-ssh-login-EN-Poster.jpg" href="/getting-started/linux-secure-shell-ssh#video-first-ssh-login" cta="Watch and read">
+  Use the VPS credentials · Open your local terminal · Verify the server identity
+
+  English 1:29 · Русский 1:31
+</Card>
+</div>
+<div className="video-guide-entry" data-category="start" data-search="first-rdp-login Your first Remote Desktop connection Первое подключение Remote Desktop Check the server credentials · Connect from Windows · Connect from a Mac">
+<Card title="Your first Remote Desktop connection" img="/videos/guides-20261204/EDIS-Global-first-rdp-login-EN-Poster.jpg" href="/getting-started/windows-remote-desktop#video-first-rdp-login" cta="Watch and read">
+  Check the server credentials · Connect from Windows · Connect from a Mac
+
+  English 1:28 · Русский 1:36
+</Card>
+</div>
+{/* collection-series3:ssh-hardening */}
+<div className="video-guide-entry" data-category="security" data-search="ssh-hardening Secure SSH without losing access Защитите SSH, сохранив доступ Keep a recovery route · Test an administrator and key · Restrict and validate">
+<Card title="Secure SSH without losing access" img="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-EN-Poster.jpg" href="/getting-started/ssh-security-hardening-guide#video-ssh-hardening" cta="Watch and read">
+  Keep a recovery route · Test an administrator and key · Restrict and validate
+
+  English 1:08 · Русский 1:14
+</Card>
+</div>
+{/* collection-series3:ports-and-firewalls */}
+<div className="video-guide-entry" data-category="network" data-search="ports-and-firewalls Open a port on your VPS Откройте порт на VPS Start inside the VPS · Check the listener · Allow only what you need">
+<Card title="Open a port on your VPS" img="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-EN-Poster.jpg" href="/faq/ip-addresses/ports-firewalls-and-connectivity#video-ports-and-firewalls" cta="Watch and read">
+  Start inside the VPS · Check the listener · Allow only what you need
+
+  English 1:10 · Русский 1:15
+</Card>
+</div>
+{/* collection-series3:additional-ipv4 */}
+<div className="video-guide-entry" data-category="network" data-search="additional-ipv4 Order and configure additional IPv4 addresses Закажите дополнительные адреса IPv4 Add, rather than replace · Review and pay · Identify your addresses">
+<Card title="Order and configure additional IPv4 addresses" img="/videos/guides-20261204-series3/EDIS-Global-additional-ipv4-EN-Poster.jpg" href="/faq/ip-addresses/order-additional-ip-address#video-additional-ipv4" cta="Watch and read">
+  Add, rather than replace · Review and pay · Identify your addresses
+
+  English 1:16 · Русский 1:17
+</Card>
+</div>
+{/* collection-series3:ipv6-setup */}
+<div className="video-guide-entry" data-category="network" data-search="ipv6-setup Configure IPv6 with the correct prefix Настройте IPv6 с правильным префиксом Allocation and prefix differ · Use your own settings · Inspect addresses and routes">
+<Card title="Configure IPv6 with the correct prefix" img="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-EN-Poster.jpg" href="/vps-management/ipv6-configuration#video-ipv6-setup" cta="Watch and read">
+  Allocation and prefix differ · Use your own settings · Inspect addresses and routes
+
+  English 1:09 · Русский 1:13
+</Card>
+</div>
+{/* collection-series3:reverse-dns-ptr */}
+<div className="video-guide-entry" data-category="network" data-search="reverse-dns-ptr Set and verify reverse DNS Настройте и проверьте обратный DNS Open Reverse DNS · Choose the correct address · Forward DNS is separate">
+<Card title="Set and verify reverse DNS" img="/videos/guides-20261204-series3/EDIS-Global-reverse-dns-ptr-EN-Poster.jpg" href="/faq/ip-addresses/setting-up-reverse-pointers#video-reverse-dns-ptr" cta="Watch and read">
+  Open Reverse DNS · Choose the correct address · Forward DNS is separate
+
+  English 1:07 · Русский 1:12
+</Card>
+</div>
+{/* collection-series3:sftp-file-transfer */}
+<div className="video-guide-entry" data-category="start" data-search="sftp-file-transfer Transfer files securely with SFTP Безопасно передавайте файлы по SFTP Use the Linux login · Connect with WinSCP · Upload or download">
+<Card title="Transfer files securely with SFTP" img="/videos/guides-20261204-series3/EDIS-Global-sftp-file-transfer-EN-Poster.jpg" href="/advanced-setup-guides/file-transfer-methods-for-linux-and-windows/transfer-files-sftp-windows#video-sftp-file-transfer" cta="Watch and read">
+  Use the Linux login · Connect with WinSCP · Upload or download
+
+  English 1:11 · Русский 1:15
+</Card>
+</div>
+{/* collection-series3:unexpected-traffic */}
+<div className="video-guide-entry" data-category="network" data-search="unexpected-traffic Investigate unexpected traffic usage Разберитесь с неожиданным расходом трафика Find the same billing cycle · Count both directions · Compare with your activity">
+<Card title="Investigate unexpected traffic usage" img="/videos/guides-20261204-series3/EDIS-Global-unexpected-traffic-EN-Poster.jpg" href="/faq/traffic-bandwidth/traffic-stats-refill-explained#video-unexpected-traffic" cta="Watch and read">
+  Find the same billing cycle · Count both directions · Compare with your activity
+
+  English 1:12 · Русский 1:19
+</Card>
+</div>
+{/* collection-series3:mtr-diagnostics */}
+<div className="video-guide-entry" data-category="network" data-search="mtr-diagnostics Read MTR results without false alarms Правильно читайте результаты MTR Start with the destination · Compare the loss pattern · Investigate destination loss">
+<Card title="Read MTR results without false alarms" img="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-EN-Poster.jpg" href="/faq/ip-addresses/understanding-packet-loss-in-mtr-traceroute#video-mtr-diagnostics" cta="Watch and read">
+  Start with the destination · Compare the loss pattern · Investigate destination loss
+
+  English 1:04 · Русский 1:03
+</Card>
+</div>
+{/* collection-series3:rdp-account-lockout */}
+<div className="video-guide-entry" data-category="start" data-search="rdp-account-lockout Resolve RDP error 0xd07 Устраните блокировку RDP 0xd07 Understand the lockout · Check credentials and policy · Use another administrator">
+<Card title="Resolve RDP error 0xd07" img="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-EN-Poster.jpg" href="/vps-management/rdp-error-0xd07-user-account-locked#video-rdp-account-lockout" cta="Watch and read">
+  Understand the lockout · Check credentials and policy · Use another administrator
+
+  English 1:09 · Русский 1:19
+</Card>
+</div>
+{/* collection-series3:residential-vs-datacentre */}
+<div className="video-guide-entry" data-category="network" data-search="residential-vs-datacentre Residential and datacentre IPs explained Домашние IP и адреса дата-центров Know what a VPS provides · Separate three properties · Location is a different question">
+<Card title="Residential and datacentre IPs explained" img="/videos/guides-20261204-series3/EDIS-Global-residential-vs-datacentre-EN-Poster.jpg" href="/faq/ip-addresses/residential-ip-addresses#video-residential-vs-datacentre" cta="Watch and read">
+  Know what a VPS provides · Separate three properties · Location is a different question
+
+  English 1:10 · Русский 1:06
+</Card>
+</div>
+{/* collection-series3:vps-speed-tests */}
+<div className="video-guide-entry" data-category="network" data-search="vps-speed-tests Run a useful VPS speed test Правильно измерьте скорость VPS Test from the VPS · Choose a suitable endpoint · Interpret the result">
+<Card title="Run a useful VPS speed test" img="/videos/guides-20261204-series3/EDIS-Global-vps-speed-tests-EN-Poster.jpg" href="/faq/traffic-bandwidth/speed-test#video-vps-speed-tests" cta="Watch and read">
+  Test from the VPS · Choose a suitable endpoint · Interpret the result
+
+  English 1:07 · Русский 1:05
+</Card>
+</div>
+{/* collection-series3:support-pin */}
+<div className="video-guide-entry" data-category="security" data-search="support-pin Find your Support PIN Найдите Support PIN Find it in the portal · Or check the welcome email">
+<Card title="Find your Support PIN" img="/videos/guides-20261204-series3/EDIS-Global-support-pin-EN-Poster.jpg" href="/vps-management/your-support-pin#video-support-pin" cta="Watch and read">
+  Find it in the portal · Or check the welcome email
+
+  Short clip · English 0:32 · Русский 0:33
+</Card>
+</div>
+{/* collection-series3:two-factor-recovery */}
+<div className="video-guide-entry" data-category="security" data-search="two-factor-recovery Recover access after losing 2FA Восстановите доступ после потери 2FA Contact from your registered email · Verification comes first">
+<Card title="Recover access after losing 2FA" img="/videos/guides-20261204-series3/EDIS-Global-two-factor-recovery-EN-Poster.jpg" href="/faq/billing-lifecycle/reset-2fa#video-two-factor-recovery" cta="Watch and read">
+  Contact from your registered email · Verification comes first
+
+  Short clip · English 0:33 · Русский 0:37
+</Card>
+</div>
+{/* collection-series3:invoices-and-contacts */}
+<div className="video-guide-entry" data-category="billing" data-search="invoices-and-contacts Download invoices and add a billing contact Скачайте счета и добавьте получателя Download an invoice · Add your invoice recipient">
+<Card title="Download invoices and add a billing contact" img="/videos/guides-20261204-series3/EDIS-Global-invoices-and-contacts-EN-Poster.jpg" href="/faq/billing-lifecycle/find-and-download-invoices#video-invoices-and-contacts" cta="Watch and read">
+  Download an invoice · Add your invoice recipient
+
+  Short clip · English 0:31 · Русский 0:31
+</Card>
+</div>
+{/* collection-series3:status-subscriptions */}
+<div className="video-guide-entry" data-category="start" data-search="status-subscriptions Subscribe to your VPS location status Подпишитесь на статус своей локации Confirm your email · Select locations and save">
+<Card title="Subscribe to your VPS location status" img="/videos/guides-20261204-series3/EDIS-Global-status-subscriptions-EN-Poster.jpg" href="/getting-started/statuspage-subscribe#video-status-subscriptions" cta="Watch and read">
+  Confirm your email · Select locations and save
+
+  Short clip · English 0:33 · Русский 0:31
+</Card>
+</div>
+{/* collection-series3:smtp-port-25 */}
+<div className="video-guide-entry" data-category="security" data-search="smtp-port-25 Port 25: open, limited and abuse-controlled Порт 25: доступ и ограничения Inbound and outbound differ · Abuse controls still apply">
+<Card title="Port 25: open, limited and abuse-controlled" img="/videos/guides-20261204-series3/EDIS-Global-smtp-port-25-EN-Poster.jpg" href="/faq/port-25-smtp-rate-limit-policy#video-smtp-port-25" cta="Watch and read">
+  Inbound and outbound differ · Abuse controls still apply
+
+  Short clip · English 0:41 · Русский 0:40
+</Card>
+</div>
+{/* collection-series3:ddos-protection */}
+<div className="video-guide-entry" data-category="security" data-search="ddos-protection Understand VPS DDoS protection Что покрывает защита от DDoS Infrastructure protection · Know the possible response">
+<Card title="Understand VPS DDoS protection" img="/videos/guides-20261204-series3/EDIS-Global-ddos-protection-EN-Poster.jpg" href="/faq/traffic-bandwidth/dos-attacks/edis-global-ddos-protection-overview#video-ddos-protection" cta="Watch and read">
+  Infrastructure protection · Know the possible response
+
+  Short clip · English 0:33 · Русский 0:36
+</Card>
+</div>
+</Columns>
+</div>

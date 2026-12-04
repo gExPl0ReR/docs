@@ -3,11 +3,44 @@ title: UFW (Uncomplicated Firewall)
 description: "Use UFW (Uncomplicated Firewall) on Linux-based systems to manage firewall rules. Brief guide covering enable, allow, deny, status, and logging commands."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 UFW manages the firewall inside a Linux VPS. This guide covers a basic Debian/Ubuntu server using SSH.
 
 <Warning>
   Enabling UFW can interrupt an existing SSH connection. Allow your actual SSH port first and keep the [VNC console](/vps-management/enable-vnc-server) available until you have tested a new login. Do not reset an existing firewall without reviewing the services and rules it protects.
 </Warning>
+
+{/* video-guide:ports-and-firewalls:start */}
+## Watch the video: Open a port on your VPS {#video-ports-and-firewalls}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-EN.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-EN-Poster.jpg"
+      label="Open a port on your VPS"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:10"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-RU.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-RU-Poster.jpg"
+      label="Откройте порт на VPS"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ports-and-firewalls-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:15"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:ports-and-firewalls:end */}
 
 ## Install and inspect UFW
 

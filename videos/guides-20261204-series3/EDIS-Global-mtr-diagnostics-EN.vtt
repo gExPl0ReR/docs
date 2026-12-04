@@ -1,0 +1,62 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.540
+Start with the final destination in an MTR report, then check
+the application
+
+00:00:05.540 --> 00:00:10.400
+itself. A router can ignore diagnostic probes while still
+forwarding traffic.
+
+00:00:11.060 --> 00:00:14.680
+High loss on an intermediate row alone does not establish an
+outage.
+
+00:00:15.420 --> 00:00:17.160
+Run at least one hundred cycles.
+
+00:00:18.000 --> 00:00:22.660
+If an earlier hop shows loss but later hops and the
+destination do not, the missing
+
+00:00:22.660 --> 00:00:24.800
+replies do not carry through in this sample.
+
+00:00:25.360 --> 00:00:29.740
+Zero destination loss is reassuring, but does not rule out
+intermittent or
+
+00:00:29.740 --> 00:00:31.100
+protocol-specific problems.
+
+00:00:31.920 --> 00:00:36.220
+If loss persists to the destination, repeat the test and
+compare the affected
+
+00:00:36.220 --> 00:00:37.940
+application’s protocol and port.
+
+00:00:38.520 --> 00:00:41.940
+Where possible, test from another source and in the reverse
+direction.
+
+00:00:42.800 --> 00:00:47.180
+This pattern needs investigation, but does not identify the
+exact faulty link by
+
+00:00:47.180 --> 00:00:47.540
+itself.
+
+00:00:48.040 --> 00:00:53.800
+Send the complete MTR report, test timestamps in UTC, source
+and destination IP
+
+00:00:53.800 --> 00:00:55.840
+addresses, and the application error.
+
+00:00:56.700 --> 00:00:58.260
+Include an external test if available.
+
+00:00:58.920 --> 00:01:02.740
+Do not report only a screenshot of one alarming intermediate
+row.

@@ -4,11 +4,44 @@ sidebarTitle: "Защита SSH"
 description: "Усильте защиту SSH в Debian и Ubuntu, сохранив доступ: проверьте аккаунт sudo и ключи, конфигурацию, ограничьте способы входа и проверьте повторное подключение."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 Усиливайте защиту SSH поэтапно: сначала настройте рабочий аккаунт администратора и SSH-ключ, затем ограничьте способы входа. Команды ниже предназначены для **Debian и Ubuntu**.
 
 <Warning>
   Оставьте текущий SSH-сеанс открытым и обеспечьте доступ к [консоли VNC](/ru/vps-management/enable-vnc-server). После каждого изменения проверяйте второй независимый вход. Не отключайте единственный работающий способ доступа.
 </Warning>
+
+{/* video-guide:ssh-hardening:start */}
+## Видеоинструкция: Защитите SSH, сохранив доступ {#video-ssh-hardening}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-RU.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-RU-Poster.jpg"
+      label="Защитите SSH, сохранив доступ"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:14"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-EN.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-EN-Poster.jpg"
+      label="Secure SSH without losing access"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ssh-hardening-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:08"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:ssh-hardening:end */}
 
 ## 1. Обновите OpenSSH {#1-update-openssh}
 

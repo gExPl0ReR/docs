@@ -4,6 +4,8 @@ sidebarTitle: "Расширение диска и раздела Linux"
 description: "Расширьте раздел Linux после увеличения диска VPS через офлайн-сеанс SystemRescue с проверкой схемы диска и настройкой swap."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 <Warning>
   ### Важное предупреждение: риски изменения размера диска {#important-notice-risks-associated-with-resizing-disk-space}
 
@@ -19,6 +21,37 @@ description: "Расширьте раздел Linux после увеличен�
 <Note>
   Это **офлайн-процедура**: обычная ОС и её службы остановлены, пока работает rescue ISO. Скриншоты показывают только одну схему. До изменений изучите `lsblk -f`, определите корневую файловую систему, swap, EFI- и загрузочные разделы, LVM и зашифрованные тома. Не переносите имена разделов из примера на другую схему.
 </Note>
+
+{/* video-guide:extend-linux-disk:start */}
+## Видеоинструкция: Расширение раздела Linux после обновления {#video-extend-linux-disk}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU-Poster.jpg"
+      label="Расширение раздела Linux после обновления"
+      captions="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:56"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN-Poster.jpg"
+      label="Extend a Linux partition after an upgrade"
+      captions="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:52"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:extend-linux-disk:end */}
 
 ## Откройте портал управления VPS {#access-the-vps-management-portal}
 

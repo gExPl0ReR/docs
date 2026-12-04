@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:02.800
+Secure SSH in stages.
+
+00:00:03.840 --> 00:00:05.480
+This guide targets Debian and Ubuntu.
+
+00:00:06.460 --> 00:00:09.920
+Keep your current session open and have the VNC console
+available.
+
+00:00:10.660 --> 00:00:13.520
+Update OpenSSH using your distribution packages.
+
+00:00:14.340 --> 00:00:17.160
+Never disable your only working way to sign in.
+
+00:00:17.820 --> 00:00:21.460
+Create a non-root administrator and test sudo in a separate
+connection.
+
+00:00:22.560 --> 00:00:27.420
+Generate a passphrase-protected SSH key on your computer, then
+install only the
+
+00:00:27.420 --> 00:00:28.500
+public key on the server.
+
+00:00:29.120 --> 00:00:32.560
+Test a new connection that permits public-key authentication
+only.
+
+00:00:33.120 --> 00:00:36.840
+Only after that succeeds, restrict password and root logins.
+
+00:00:37.660 --> 00:00:41.820
+The settings shown are for a key-only setup without PAM-based
+multi-factor
+
+00:00:41.820 --> 00:00:46.600
+authentication. Included configuration files and Match blocks
+can change effective
+
+00:00:46.600 --> 00:00:50.840
+settings. Validate the configuration before reloading SSH.
+
+00:00:51.960 --> 00:00:55.140
+Run the syntax and effective-configuration checks in the
+written guide.
+
+00:00:55.650 --> 00:00:58.180
+If validation passes, reload SSH.
+
+00:00:59.560 --> 00:01:02.840
+Open another fresh connection and test both key login and
+sudo.
+
+00:01:03.620 --> 00:01:06.560
+Close the original session only when the new access works.
