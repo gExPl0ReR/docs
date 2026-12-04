@@ -74,7 +74,7 @@ a.video-guide-promo:focus-visible { outline: 3px solid #d55200; outline-offset: 
 .video-guide-promo img { display: block; width: 124px; height: auto; flex: 0 0 124px; margin: 0 !important; border-radius: 0; }
 .video-guide-promo-copy { display: block; min-width: 0; }
 .video-guide-promo-title { display: block; font-size: 1.125rem; line-height: 1.35; font-weight: 700; }
-.video-guide-promo-description { display: block; margin-top: 0.3rem; font-size: 0.925rem; line-height: 1.5; color: #57534e; }
+.video-guide-promo-description { display: block; margin-top: 0.3rem; font-size: 0.925rem; line-height: 1.5; font-weight: 400; color: #57534e; }
 .video-guide-promo-cta { display: block; margin-top: 0.6rem; font-size: 0.925rem; line-height: 1.4; font-weight: 650; color: #a63e00; }
 a.video-guide-promo:hover .video-guide-promo-cta { text-decoration: underline; text-underline-offset: 3px; }
 html.dark a.video-guide-promo { background: #241c16; border-color: #795139; border-left-color: #f96002; color: #faf6f2; }
