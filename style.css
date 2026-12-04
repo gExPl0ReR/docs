@@ -53,3 +53,37 @@
 .video-guide-reset { margin-top: 0.75rem; text-decoration: underline; border: 0; padding-left: 0; }
 html.dark .video-guide-filter { border-color: #475569; }
 html.dark .video-guide-filter input, html.dark .video-guide-categories button { border-color: #718096; }
+
+/* Compact introduction to the bilingual video collection. */
+a.video-guide-promo {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+    margin: 1.25rem 0 1.75rem;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid #efccaf;
+    border-left: 4px solid #d55200;
+    border-radius: 0.8rem;
+    background: #fff8f1;
+    color: #242424;
+    text-decoration: none !important;
+    transition: border-color 150ms ease, background-color 150ms ease;
+}
+a.video-guide-promo:hover { border-color: #d55200; background: #fff1e3; }
+a.video-guide-promo:focus-visible { outline: 3px solid #d55200; outline-offset: 4px; }
+.video-guide-promo img { display: block; width: 124px; height: auto; flex: 0 0 124px; margin: 0 !important; border-radius: 0; }
+.video-guide-promo-copy { display: block; min-width: 0; }
+.video-guide-promo-title { display: block; font-size: 1.125rem; line-height: 1.35; font-weight: 700; }
+.video-guide-promo-description { display: block; margin-top: 0.3rem; font-size: 0.925rem; line-height: 1.5; color: #57534e; }
+.video-guide-promo-cta { display: block; margin-top: 0.6rem; font-size: 0.925rem; line-height: 1.4; font-weight: 650; color: #a63e00; }
+a.video-guide-promo:hover .video-guide-promo-cta { text-decoration: underline; text-underline-offset: 3px; }
+html.dark a.video-guide-promo { background: #241c16; border-color: #795139; border-left-color: #f96002; color: #faf6f2; }
+html.dark a.video-guide-promo:hover { background: #302217; border-color: #f96002; }
+html.dark .video-guide-promo-description { color: #ded3ca; }
+html.dark .video-guide-promo-cta { color: #ffb27b; }
+@media (max-width: 540px) {
+    a.video-guide-promo { gap: 0.8rem; padding: 1rem 0.9rem; }
+    .video-guide-promo img { width: 88px; flex-basis: 88px; }
+    .video-guide-promo-title { font-size: 1rem; }
+    .video-guide-promo-description, .video-guide-promo-cta { font-size: 0.875rem; }
+}
