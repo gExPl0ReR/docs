@@ -4,6 +4,8 @@ sidebarTitle: "Resize Linux disk/partition"
 description: "Expand a Linux partition after a VPS disk upgrade using an offline SystemRescue session, with disk-layout checks and swap configuration guidance."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 <Warning>
   ### Important notice: risks associated with resizing disk space
 
@@ -20,6 +22,37 @@ Here’s a general guide on how to resize disk space manually:
 <Note>
   This is an **offline procedure**: the normal operating system and its services are stopped while the rescue ISO runs. The screenshots show one layout only. Before changing partitions, inspect `lsblk -f` and identify the root filesystem, swap, any EFI or boot partition, and any LVM or encrypted volumes. Do not apply the example partition names to a different layout.
 </Note>
+
+{/* video-guide:extend-linux-disk:start */}
+## Watch the video: Extend a Linux partition after an upgrade {#video-extend-linux-disk}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN-Poster.jpg"
+      label="Extend a Linux partition after an upgrade"
+      captions="/videos/guides-20261204/EDIS-Global-extend-linux-disk-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:52"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU-Poster.jpg"
+      label="Расширение раздела Linux после обновления"
+      captions="/videos/guides-20261204/EDIS-Global-extend-linux-disk-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:56"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:extend-linux-disk:end */}
 
 ## Access the VPS Management Portal
 

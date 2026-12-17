@@ -4,6 +4,39 @@ sidebarTitle: IPv6 setup
 description: "Configure IPv6 on an EDIS Global VPS: the /64-equivalent allocation, /48 prefix length, location-specific gateway, and the 20-address limit."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
+{/* video-guide:ipv6-setup:start */}
+## Watch the video: Configure IPv6 with the correct prefix {#video-ipv6-setup}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-EN.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-EN-Poster.jpg"
+      label="Configure IPv6 with the correct prefix"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:09"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-RU.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-RU-Poster.jpg"
+      label="Настройте IPv6 с правильным префиксом"
+      captions="/videos/guides-20261204-series3/EDIS-Global-ipv6-setup-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:13"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:ipv6-setup:end */}
+
 ## Understand your IPv6 allocation
 
 Every EDIS Global VPS receives its own **IPv6 allocation equivalent in size to a /64**. This allocation belongs to that VPS, but it is **not routed as a separate /64 subnet**.

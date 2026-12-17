@@ -1,0 +1,19 @@
+export const SupportVideo = ({ src, poster, label, captions, captionLanguage, captionLabel, duration, linkLabel }) => (
+  <figure className="my-4">
+    <video
+      controls
+      playsInline
+      preload="none"
+      className="w-full aspect-video rounded-xl"
+      aria-label={label}
+      poster={poster}
+      src={src}
+    >
+      <track kind="captions" src={captions} srcLang={captionLanguage} label={captionLabel} />
+      <a href={src}>{linkLabel}</a>
+    </video>
+    <figcaption className="mt-2 text-sm">
+      {duration} · <a href={src}>{linkLabel}</a>
+    </figcaption>
+  </figure>
+);

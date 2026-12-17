@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:01.360 --> 00:00:06.740
+To add RAM or CPU cores, sign in to the EDIS Global portal and
+open the correct VPS
+
+00:00:06.740 --> 00:00:09.000
+under Services, My Services.
+
+00:00:09.740 --> 00:00:11.180
+Check its IP and description.
+
+00:00:11.940 --> 00:00:14.980
+Open Configurable Options and choose Upgrade Resources.
+
+00:00:15.760 --> 00:00:19.740
+Select the additional resources, review the price and pay the
+upgrade invoice.
+
+00:00:20.420 --> 00:00:22.620
+Wait for payment confirmation and the upgrade instructions.
+
+00:00:23.580 --> 00:00:27.100
+The published processing time is within seven minutes after
+confirmed payment.
+
+00:00:27.580 --> 00:00:31.340
+Do not assume the resources are ready merely because the bank
+shows a transaction.
+
+00:00:32.240 --> 00:00:35.360
+If confirmation is missing, check the invoice and contact
+support.
+
+00:00:36.080 --> 00:00:38.920
+RAM and CPU upgrades require a power cycle.
+
+00:00:39.500 --> 00:00:42.080
+Save your work and shut down the operating system normally.
+
+00:00:42.700 --> 00:00:47.020
+Wait until the portal shows that the VPS is fully powered off,
+then click Start.
+
+00:00:47.680 --> 00:00:52.080
+Restarting only inside the operating system is not the same as
+powering the virtual
+
+00:00:52.080 --> 00:00:53.100
+machine off and on.
+
+00:00:53.740 --> 00:00:55.480
+Reconnect and verify the result.
+
+00:00:56.120 --> 00:01:02.060
+In Linux, check memory with free minus h and CPU information
+with lscpu.
+
+00:01:02.680 --> 00:01:07.380
+In Windows, open Task Manager, Performance, and inspect memory
+and logical
+
+00:01:07.380 --> 00:01:12.240
+processors. If the expected resources are still missing, send
+support the VPS
+
+00:01:12.240 --> 00:01:14.700
+identifier and what the operating system reports.

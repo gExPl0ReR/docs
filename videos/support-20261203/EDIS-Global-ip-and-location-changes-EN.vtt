@@ -1,0 +1,129 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.460
+An IP replacement and a location change are different
+jobs.
+
+00:00:05.220 --> 00:00:08.280
+Replacing an address keeps your existing server
+installation.
+
+00:00:09.000 --> 00:00:11.840
+Changing location provisions a replacement server.
+
+00:00:12.500 --> 00:00:15.220
+Understand which one you need before confirming.
+
+00:00:16.000 --> 00:00:21.200
+Before an IP replacement, back up important data and make
+sure you can use the
+
+00:00:21.200 --> 00:00:25.920
+VNC console. Once confirmed, the old address is
+permanently released.
+
+00:00:26.680 --> 00:00:30.860
+Your existing Remote Desktop or SSH connection to it will
+stop working.
+
+00:00:31.960 --> 00:00:36.900
+Open the VPS dashboard and find Primary IP version four.
+
+00:00:36.900 --> 00:00:38.280
+Use its change icon.
+
+00:00:39.160 --> 00:00:42.860
+EDIS Global offers an eligible primary address change
+within the first
+
+00:00:42.860 --> 00:00:44.600
+twenty-four hours after delivery.
+
+00:00:45.360 --> 00:00:49.340
+Review the current eligibility and confirmation message
+before proceeding.
+
+00:00:50.220 --> 00:00:51.400
+Paid options are separate.
+
+00:00:52.400 --> 00:00:54.020
+Read the confirmation carefully.
+
+00:00:54.900 --> 00:00:56.940
+The old address cannot be restored.
+
+00:00:56.940 --> 00:01:02.420
+A replacement does not guarantee a particular reputation,
+location result, or
+
+00:01:02.420 --> 00:01:03.700
+access from your country.
+
+00:01:04.380 --> 00:01:06.500
+Close the dialog if you are not ready.
+
+00:01:07.500 --> 00:01:11.780
+After assignment, check the new address and network
+details in your panel.
+
+00:01:12.360 --> 00:01:16.740
+Use the console and the matching Windows or Ubuntu guide
+to update the
+
+00:01:16.740 --> 00:01:21.720
+operating system. Do not guess the gateway or copy
+documentation examples.
+
+00:01:22.500 --> 00:01:27.960
+If the panel still shows old or conflicting details, stop
+and ask support to
+
+00:01:27.960 --> 00:01:28.460
+correct them.
+
+00:01:29.240 --> 00:01:32.300
+Test access to the new address before closing the console.
+
+00:01:33.080 --> 00:01:38.400
+Update DNS records, allowlists, monitoring, and saved
+connections that use the
+
+00:01:38.400 --> 00:01:44.180
+old address. Reinstalling also replaces the network
+configuration, but erases
+
+00:01:44.180 --> 00:01:48.660
+your data. Use it only when you deliberately want a fresh
+system.
+
+00:01:49.260 --> 00:01:53.860
+For a location change, contact support with the service
+and desired location.
+
+00:01:54.460 --> 00:01:58.380
+The eligible one-time offer is within twenty-four hours of
+purchase.
+
+00:01:59.220 --> 00:02:02.560
+The replacement has new login details and a new IP.
+
+00:02:03.160 --> 00:02:07.640
+Your applications and data are not transferred, and a
+completed replacement
+
+00:02:07.640 --> 00:02:09.360
+removes the refund option.
+
+00:02:10.040 --> 00:02:11.060
+Back up first.
+
+00:02:12.040 --> 00:02:16.300
+For a later migration, order the new server, move and test
+your applications,
+
+00:02:17.220 --> 00:02:22.340
+then update DNS. Cancel the old service only after the
+migration is verified.
+
+00:02:22.340 --> 00:02:26.160
+Allow for both services to be billed while they overlap.

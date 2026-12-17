@@ -4,11 +4,44 @@ sidebarTitle: "PayPal subscriptions explained"
 description: "Understand who sends your PayPal subscription payments, how to manage them, and what to check when a payment stops or arrives unexpectedly."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 <Info>
   **PayPal sends scheduled subscription payments automatically. EDIS Global does not actively charge your PayPal account for each recurring payment.**
 
   You authorise the subscription in PayPal. PayPal then processes payments according to the schedule you approved.
 </Info>
+
+{/* video-guide:paypal-subscriptions:start */}
+## Watch the video: How PayPal subscriptions work {#video-paypal-subscriptions}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-EN.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-EN-Poster.jpg"
+      label="How PayPal subscriptions work"
+      captions="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:09"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-RU.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-RU-Poster.jpg"
+      label="Как работают подписки PayPal"
+      captions="/videos/guides-20261204/EDIS-Global-paypal-subscriptions-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:11"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:paypal-subscriptions:end */}
 
 ## What is a PayPal subscription? {#what-is-a-paypal-subscription}
 
@@ -19,6 +52,10 @@ Think of it like a **standing order at a bank**: you give permission once, and p
 This page explains the **fixed, scheduled PayPal subscriptions used for EDIS Global services**. A one-off PayPal payment does not, by itself, create a subscription.
 
 ## Who initiates each payment? {#who-initiates-each-payment}
+
+<Frame caption="PayPal sends payments on your behalf according to the schedule you authorised. Manage an unwanted subscription in your PayPal account.">
+  <img src="/images/paypal-scheduled-payments.png" alt="PayPal sends payments on your behalf according to the schedule you authorised. Manage an unwanted subscription in your PayPal account." />
+</Frame>
 
 1. **You approve the subscription** in PayPal, including its amount and payment frequency.
 2. **PayPal runs the schedule** and processes the recurring payments using the funding source assigned to that subscription.

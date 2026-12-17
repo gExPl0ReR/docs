@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00:01.365 --> 00:00:05.385
+Your banking app may show an amount as pending even though the
+EDIS Global invoice
+
+00:00:05.385 --> 00:00:10.645
+is still unpaid. A card reservation temporarily holds funds
+and reduces your
+
+00:00:10.645 --> 00:00:15.425
+available balance. It is not, by itself, a completed payment
+to EDIS Global.
+
+00:00:16.035 --> 00:00:18.255
+Capture is the step that completes the charge.
+
+00:00:18.935 --> 00:00:21.735
+An interrupted checkout can leave an uncaptured reservation.
+
+00:00:22.615 --> 00:00:27.115
+If a second attempt succeeds, you might briefly see one
+pending hold and one
+
+00:00:27.115 --> 00:00:28.815
+completed charge for the same amount.
+
+00:00:29.635 --> 00:00:32.395
+That does not automatically mean two completed payments.
+
+00:00:33.235 --> 00:00:38.135
+An uncaptured reservation is released or expires; it is not
+refunded because no
+
+00:00:38.135 --> 00:00:42.795
+payment was completed. A captured payment can be refunded if
+approved under the
+
+00:00:42.795 --> 00:00:48.055
+applicable policy. Holds often expire within about seven days,
+but the exact release
+
+00:00:48.055 --> 00:00:49.735
+and banking display can vary.
+
+00:00:50.315 --> 00:00:54.255
+Check the invoice and whether your bank calls the transaction
+pending or completed.
+
+00:00:55.055 --> 00:00:59.215
+If the situation is unclear, contact support before repeatedly
+retrying.
+
+00:00:59.755 --> 00:01:03.515
+Provide the invoice number, time, amount and payment
+reference.
+
+00:01:04.355 --> 00:01:08.075
+Never send a full card number, security code or banking
+password.

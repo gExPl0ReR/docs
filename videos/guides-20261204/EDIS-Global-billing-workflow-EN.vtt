@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.100
+Here is the EDIS Global renewal timeline.
+
+00:00:03.920 --> 00:00:05.820
+Day zero is the payment due date.
+
+00:00:06.440 --> 00:00:09.160
+Your renewal invoice is created seven days earlier.
+
+00:00:09.920 --> 00:00:14.160
+Available account credit normally pays it immediately, unless
+automatic credit
+
+00:00:14.160 --> 00:00:16.360
+application has been disabled for your account.
+
+00:00:17.120 --> 00:00:21.660
+For an unpaid renewal using a stored card, the automatic
+charge is attempted three
+
+00:00:21.660 --> 00:00:23.180
+days before the due date.
+
+00:00:23.720 --> 00:00:26.880
+An invoice being issued is not the same as a successful debit.
+
+00:00:27.440 --> 00:00:29.660
+Check that the invoice actually says Paid.
+
+00:00:30.500 --> 00:00:33.300
+PayPal subscriptions follow their separately authorised
+schedule.
+
+00:00:34.100 --> 00:00:38.240
+An unpaid reminder is sent two days before the due date,
+followed by overdue
+
+00:00:38.240 --> 00:00:41.220
+reminders one, two and three days afterwards.
+
+00:00:42.000 --> 00:00:44.260
+Pay promptly and verify the invoice status.
+
+00:00:45.080 --> 00:00:49.540
+A bank transfer being sent, or a crypto transaction being
+detected, does not yet
+
+00:00:49.540 --> 00:00:50.800
+mean the invoice is paid.
+
+00:00:51.360 --> 00:00:56.040
+Seven days after the due date, the unpaid VPS is suspended and
+powers down.
+
+00:00:56.600 --> 00:01:00.200
+Paying its outstanding renewal invoice reactivates a suspended
+service
+
+00:01:00.200 --> 00:01:03.680
+automatically. At fourteen days, the service is terminated.
+
+00:01:04.580 --> 00:01:08.540
+If that has already happened, contact support promptly about
+recovery before
+
+00:01:08.540 --> 00:01:08.980
+deletion.
+
+00:01:09.640 --> 00:01:15.220
+Six days after termination, day twenty in this non-payment
+timeline, the VPS data is
+
+00:01:15.220 --> 00:01:18.740
+permanently deleted and the renewal invoice is cancelled.
+
+00:01:18.740 --> 00:01:20.260
+Recovery is no longer possible.
+
+00:01:20.940 --> 00:01:23.700
+These are service data, not your accounting records.
+
+00:01:24.220 --> 00:01:26.340
+Do not treat the retention window as a backup.
+
+00:01:26.340 --> 00:01:31.620
+If you request immediate or end-of-term cancellation yourself,
+the six-day retention
+
+00:01:31.620 --> 00:01:34.320
+window starts at the actual termination date.
+
+00:01:34.800 --> 00:01:38.160
+It does not always run to twenty days after a renewal due
+date.
+
+00:01:38.540 --> 00:01:42.860
+Check your service and cancellation details in the portal, and
+act before deletion.

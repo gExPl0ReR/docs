@@ -4,9 +4,40 @@ sidebarTitle: "Индикаторы состояния VPS"
 description: "Что означают индикаторы RUNNING, INTERNET THROTTLED, INTERNET BLOCKED, STOPPED и INSTALLING OS и как восстановить обычный доступ к интернету."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 Индикаторы состояния в [панели управления VPS](https://manage.edisglobal.com/) показывают, работает ли VPS и ограничено ли его интернет-соединение.
 
 Чтобы найти их, откройте **Services → My Services**, выберите VPS и найдите **Server Status** в блоке **Information** на вкладке **Server Information**.
+
+## Посмотрите видеоинструкцию {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU-Poster.jpg"
+      label="Не удаётся подключиться к VPS? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:27"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN-Poster.jpg"
+      label="Cannot connect to your VPS? — English"
+      captions="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="2:00"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
 
 <Frame caption="Индикаторы состояния VPS и примеры сочетаний состояния питания и интернет-соединения.">
   <img src="/images/vps-status-badges.png" alt="Зелёный RUNNING; RUNNING с жёлтым INTERNET THROTTLED; RUNNING с красным INTERNET BLOCKED; красный STOPPED; синий INSTALLING OS." style={{ width: "100%", maxWidth: "760px", margin: "0 auto" }} />

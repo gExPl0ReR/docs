@@ -3,6 +3,8 @@ title: "Смена IP-адреса"
 description: "Как сменить IP-адрес VPS: EDIS Global предлагает одну бесплатную смену в течение 24 часов после предоставления услуги; затем взимается небольшая плата за каждый IP."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 import { CtaButton } from "/snippets/cta-button.mdx";
 
 ## Как сменить IP-адрес {#how-to-change-your-ip-address}
@@ -12,6 +14,39 @@ import { CtaButton } from "/snippets/cta-button.mdx";
 Вы можете один раз **бесплатно сменить основной IPv4-адрес**, если запросите смену в первые 24 часа после предоставления VPS.
 
 При смене IP сохраняются та же услуга VPS, локация сервера, тариф и период оплаты.
+
+<Warning>
+  При смене основного IP старый адрес сразу перестаёт работать. Заранее обеспечьте доступ через VNC. Переустановка для применения нового IP удаляет данные VPS; чтобы сохранить их, настройте сеть вручную.
+</Warning>
+
+## Посмотрите видеоинструкцию {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU-Poster.jpg"
+      label="Заменить IP или сменить локацию? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:39"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN-Poster.jpg"
+      label="Change IP or move location? — English"
+      captions="/videos/support-20261203/EDIS-Global-ip-and-location-changes-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="2:27"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
 
 <Info>
   **Значок замены рядом с Primary IPv4 отображается в панели только в первые 24 часа после предоставления услуги.** Обычно он исчезает по окончании периода бесплатной смены. Это другой значок, чем обновление списка платного Bespoke, описанное ниже. После этого используйте [платные варианты смены IP](#ip-change-after-24-hours).

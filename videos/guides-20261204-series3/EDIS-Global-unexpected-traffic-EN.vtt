@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.120
+Open your VPS and find Traffic Information on Server
+Information.
+
+00:00:05.840 --> 00:00:09.520
+Record the used traffic, current allowance and next monthly
+refill.
+
+00:00:10.380 --> 00:00:12.480
+Compare measurements from the same service cycle.
+
+00:00:13.120 --> 00:00:17.140
+A calendar month and your VPS monthly cycle may not have the
+same dates.
+
+00:00:17.780 --> 00:00:22.540
+EDIS Global measures incoming plus outgoing traffic on the VPS
+Ethernet interface.
+
+00:00:23.300 --> 00:00:25.680
+A download and a later upload both contribute.
+
+00:00:26.780 --> 00:00:29.560
+Scroll to Daily Traffic to find unusually busy days.
+
+00:00:29.840 --> 00:00:35.320
+The cumulative chart uses a logarithmic vertical scale, so
+equal visual spacing does
+
+00:00:35.320 --> 00:00:36.480
+not mean equal amounts.
+
+00:00:37.160 --> 00:00:41.240
+Compare those days with your own transfers, updates and
+application activity.
+
+00:00:41.800 --> 00:00:45.600
+Check the services running inside the VPS and any unexpected
+connections.
+
+00:00:46.480 --> 00:00:51.780
+If the usage remains unexplained, send support the VPS
+identifier, the exact period
+
+00:00:51.780 --> 00:00:53.320
+and the measurements you compared.
+
+00:00:54.040 --> 00:00:55.680
+Check the time remaining before refill.
+
+00:00:56.200 --> 00:01:00.820
+Pool traffic assigned to this VPS increases its current
+allowance, but unused
+
+00:01:00.820 --> 00:01:03.400
+assigned traffic expires at the monthly refill.
+
+00:01:03.940 --> 00:01:06.400
+Unassigned shared pool traffic does not expire.
+
+00:01:07.280 --> 00:01:10.960
+Review recurring demand before choosing more pool traffic or a
+larger plan.

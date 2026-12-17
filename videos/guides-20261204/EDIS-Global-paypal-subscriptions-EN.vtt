@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00:01.380 --> 00:00:04.980
+A fixed PayPal subscription is a payment schedule you approve
+in PayPal.
+
+00:00:05.820 --> 00:00:08.540
+PayPal sends the agreed amount at the agreed intervals.
+
+00:00:09.400 --> 00:00:13.400
+For these subscriptions, EDIS Global does not request each
+individual charge.
+
+00:00:14.220 --> 00:00:17.680
+A one-off PayPal checkout does not automatically create a
+subscription.
+
+00:00:18.470 --> 00:00:23.270
+An upgrade, cancellation, manual payment or payment from
+account credit may not
+
+00:00:23.270 --> 00:00:25.090
+change an existing PayPal subscription.
+
+00:00:25.090 --> 00:00:27.350
+It can keep sending the old amount.
+
+00:00:28.030 --> 00:00:32.610
+Review subscriptions whenever your services change to avoid
+duplicate payments or a
+
+00:00:32.610 --> 00:00:33.890
+payment that is too small.
+
+00:00:34.410 --> 00:00:39.630
+In PayPal, open Settings, then Payments, then Automatic
+Payments or Subscriptions
+
+00:00:39.630 --> 00:00:44.650
+and saved businesses. Select the relevant agreement and review
+its status, amount
+
+00:00:44.650 --> 00:00:49.150
+and funding source. Cancel the agreement there if you want to
+stop future scheduled
+
+00:00:49.150 --> 00:00:51.390
+payments. Menu names can vary.
+
+00:00:52.080 --> 00:00:57.160
+Stopping a PayPal subscription does not cancel your VPS or
+settle unpaid invoices.
+
+00:00:57.800 --> 00:01:01.080
+Cancel the service separately in the EDIS Global portal when
+needed.
+
+00:01:01.760 --> 00:01:06.340
+If PayPal shows a completed payment but the invoice is unpaid,
+send support the
+
+00:01:06.340 --> 00:01:08.660
+invoice number and PayPal transaction ID.

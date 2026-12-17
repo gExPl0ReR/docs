@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:01.245 --> 00:00:04.665
+Remote Desktop connects you to the desktop of a Windows VPS.
+
+00:00:05.105 --> 00:00:10.625
+Use the server IP and Windows account credentials, normally
+Administrator, not your
+
+00:00:10.625 --> 00:00:12.225
+EDIS Global portal password.
+
+00:00:12.905 --> 00:00:17.265
+After reinstalling Windows, use the new password chosen during
+installation and
+
+00:00:17.265 --> 00:00:19.065
+allow installation to finish first.
+
+00:00:19.866 --> 00:00:22.606
+On a Windows computer, open Remote Desktop Connection.
+
+00:00:23.366 --> 00:00:25.246
+Enter your VPS IP in Computer.
+
+00:00:25.946 --> 00:00:29.686
+Under Show Options, enter the VPS username, then choose
+Connect.
+
+00:00:30.386 --> 00:00:32.726
+Enter the Windows VPS password when asked.
+
+00:00:33.426 --> 00:00:36.186
+Save credentials only on a trusted device you control.
+
+00:00:36.886 --> 00:00:39.286
+On macOS, use Microsoft Windows App.
+
+00:00:39.286 --> 00:00:45.126
+Add a PC connection, enter the VPS IP as the PC name, and
+choose the correct account
+
+00:00:45.126 --> 00:00:49.486
+credentials. Open the new connection and enter the VPS
+password when prompted.
+
+00:00:49.986 --> 00:00:52.946
+The friendly name is just a label to help you recognise the
+connection.
+
+00:00:53.686 --> 00:00:57.846
+If a certificate warning appears, verify that the destination
+and certificate belong
+
+00:00:57.846 --> 00:00:59.626
+to the server you intended to reach.
+
+00:01:00.166 --> 00:01:03.666
+Do not automatically dismiss an unexpected certificate change.
+
+00:01:04.126 --> 00:01:08.866
+Once verified, continue. A successful connection shows the
+Windows desktop of your
+
+00:01:08.866 --> 00:01:09.226
+VPS.
+
+00:01:09.946 --> 00:01:12.466
+If the connection fails, keep the exact error.
+
+00:01:13.046 --> 00:01:16.246
+Check that the VPS is running and that you used the current
+Windows credentials.
+
+00:01:17.166 --> 00:01:19.586
+Avoid repeated guesses that may lock the account.
+
+00:01:20.266 --> 00:01:24.586
+Use the connection-troubleshooting or Windows-password-
+recovery guide; the VNC
+
+00:01:24.586 --> 00:01:27.286
+console can help when Remote Desktop is unavailable.

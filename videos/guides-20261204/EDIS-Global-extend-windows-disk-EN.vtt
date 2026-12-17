@@ -1,0 +1,77 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:04.198
+A VPS disk upgrade enlarges the virtual disk.
+
+00:00:04.698 --> 00:00:08.918
+Windows may still show the old size for drive C until you
+extend its volume.
+
+00:00:09.518 --> 00:00:13.738
+This walkthrough covers a normal supported volume with
+adjacent unallocated space.
+
+00:00:14.278 --> 00:00:16.778
+Back up important data before changing partitions.
+
+00:00:17.678 --> 00:00:22.998
+After the upgrade is confirmed, shut down Windows, verify the
+VPS is fully off, and
+
+00:00:22.998 --> 00:00:23.978
+start it from the portal.
+
+00:00:24.618 --> 00:00:25.918
+Reconnect as an administrator.
+
+00:00:26.238 --> 00:00:28.938
+Open Run and enter the command shown on screen.
+
+00:00:29.649 --> 00:00:33.389
+Inspect the correct disk, existing volume and unallocated
+space.
+
+00:00:33.969 --> 00:00:38.449
+When compatible unallocated space follows the volume on the
+same disk, right-click
+
+00:00:38.449 --> 00:00:40.609
+that volume and choose Extend Volume.
+
+00:00:41.309 --> 00:00:44.209
+Follow the wizard, review the amount to add and finish.
+
+00:00:44.769 --> 00:00:49.209
+Extending an existing supported volume is different from
+formatting it or creating a
+
+00:00:49.209 --> 00:00:49.649
+new volume.
+
+00:00:49.649 --> 00:00:52.949
+If Extend Volume is greyed out, inspect the layout.
+
+00:00:53.569 --> 00:00:59.049
+A recovery, EFI or data partition may be in the way, or the
+storage layout may need
+
+00:00:59.049 --> 00:01:02.489
+a different procedure. Do not delete it just to enable the
+button.
+
+00:01:02.929 --> 00:01:05.809
+Use the linked guide or get help for that specific layout.
+
+00:01:06.369 --> 00:01:10.729
+Refresh Disk Management and File Explorer to confirm the new
+volume size and free
+
+00:01:10.729 --> 00:01:13.409
+space. Check that your applications still work.
+
+00:01:14.029 --> 00:01:18.529
+Keep the distinction clear: the portal shows the virtual disk
+capacity, while
+
+00:01:18.529 --> 00:01:21.409
+Windows shows how that disk is partitioned and used.

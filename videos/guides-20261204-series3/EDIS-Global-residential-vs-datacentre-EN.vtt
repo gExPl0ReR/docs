@@ -1,0 +1,62 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.520
+EDIS Global VPS addresses are static, dedicated datacentre
+addresses.
+
+00:00:06.280 --> 00:00:10.300
+Residential addresses belong to household or consumer internet
+connections.
+
+00:00:11.080 --> 00:00:15.560
+We do not provide residential or mobile-carrier connections,
+including through
+
+00:00:15.560 --> 00:00:16.720
+bespoke IP selection.
+
+00:00:17.580 --> 00:00:20.320
+Static describes whether an address stays assigned.
+
+00:00:21.140 --> 00:00:25.720
+Dedicated means it is exclusively assigned to your VPS while
+you use the service.
+
+00:00:26.920 --> 00:00:28.580
+Residential describes the type of connection.
+
+00:00:29.140 --> 00:00:32.980
+A static, dedicated address can still be a datacentre address.
+
+00:00:33.640 --> 00:00:38.860
+Choosing another country, reinstalling Windows or running a
+VPN does not turn a VPS
+
+00:00:38.860 --> 00:00:40.600
+address into a residential one.
+
+00:00:41.120 --> 00:00:45.420
+Country geolocation and network classification answer
+different questions.
+
+00:00:45.900 --> 00:00:50.460
+Bespoke selection changes which available VPS address you
+receive, not the
+
+00:00:50.460 --> 00:00:51.160
+connection type.
+
+00:00:51.720 --> 00:00:55.220
+Websites and apps apply their own classification and access
+rules.
+
+00:00:55.860 --> 00:01:00.980
+EDIS Global cannot guarantee acceptance, a particular
+reputation score or browsing
+
+00:01:00.980 --> 00:01:06.000
+without challenges. If a service requires residential access,
+check that requirement
+
+00:01:06.000 --> 00:01:08.740
+before ordering or changing your VPS address.

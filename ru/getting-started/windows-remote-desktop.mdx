@@ -4,6 +4,39 @@ sidebarTitle: "Удалённый рабочий стол (RDP)"
 description: "Подключение к Windows Server VPS по протоколу удалённого рабочего стола RDP. Пошаговые инструкции для Windows и macOS и советы по устранению неполадок."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
+{/* video-guide:first-rdp-login:start */}
+## Видеоинструкция: Первое подключение Remote Desktop {#video-first-rdp-login}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-first-rdp-login-RU.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-first-rdp-login-RU-Poster.jpg"
+      label="Первое подключение Remote Desktop"
+      captions="/videos/guides-20261204/EDIS-Global-first-rdp-login-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:36"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204/EDIS-Global-first-rdp-login-EN.mp4"
+      poster="/videos/guides-20261204/EDIS-Global-first-rdp-login-EN-Poster.jpg"
+      label="Your first Remote Desktop connection"
+      captions="/videos/guides-20261204/EDIS-Global-first-rdp-login-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:28"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:first-rdp-login:end */}
+
 ## Как подключиться к удалённой системе из Windows и macOS {#how-to-connect-to-a-remote-system-on-windows-and-macos}
 
 Это руководство описывает подключение к серверу Windows по протоколу Remote Desktop Protocol (RDP). Основное внимание уделено Windows, но также приведены шаги для macOS. Убедитесь, что на VPS установлена Windows. Если вы заказали VPS с Linux, в любой момент можно [переустановить ОС](/ru/vps-management/autoinstall-reinstall-install-vps-linux-windows), выбрав Windows.

@@ -4,9 +4,40 @@ sidebarTitle: "VPS status badges"
 description: "Understand RUNNING, INTERNET THROTTLED, INTERNET BLOCKED, STOPPED and INSTALLING OS badges, and learn how to restore normal internet access."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 Status badges in the [VPS Management Portal](https://manage.edisglobal.com/) show whether your VPS is running and whether its internet connection is restricted.
 
 To find them, open **Services → My Services**, select your VPS and look for **Server Status** in the **Information** panel on the **Server Information** tab.
+
+## Watch the walkthrough {#watch-the-walkthrough}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN.mp4"
+      poster="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN-Poster.jpg"
+      label="Cannot connect to your VPS? — English"
+      captions="/videos/support-20261203/EDIS-Global-connection-troubleshooting-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="2:00"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU.mp4"
+      poster="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU-Poster.jpg"
+      label="Не удаётся подключиться к VPS? — Русский"
+      captions="/videos/support-20261203/EDIS-Global-connection-troubleshooting-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="2:27"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
 
 <Frame caption="VPS status badges and examples of combined power and internet states.">
   <img src="/images/vps-status-badges.png" alt="Green RUNNING badge; RUNNING with yellow INTERNET THROTTLED; RUNNING with red INTERNET BLOCKED; red STOPPED; and blue INSTALLING OS." style={{ width: "100%", maxWidth: "760px", margin: "0 auto" }} />

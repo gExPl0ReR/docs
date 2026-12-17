@@ -34,6 +34,10 @@ This manual guides you through a manual installation of host-provided Windows .i
 
 ## Installation
 
+<Warning>
+  When using **UEFI or vTPM** on EDIS Global VPS, **Disk Driver must be VirtIO; IDE will not work**. If the Windows installer cannot see the disk, load the VirtIO storage driver as described below. Before changing an existing installation, prepare its driver and backup; see the [UEFI, vTPM and disk-driver guide](/vps-management/uefi-vs-bios-and-v-tpm).
+</Warning>
+
 <Steps>
   <Step title='Log in to your'>
     [VPS Management Portal](https://manage.edisglobal.com/clientarea.php)

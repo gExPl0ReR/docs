@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.860
+EDIS Global provides DDoS protection across its locations to
+safeguard the network
+
+00:00:05.860 --> 00:00:07.820
+and reduce effects on other customers.
+
+00:00:08.660 --> 00:00:12.560
+This is not service-specific protection for your application,
+and it does not
+
+00:00:12.560 --> 00:00:15.160
+guarantee uninterrupted access during an attack.
+
+00:00:15.760 --> 00:00:19.920
+The response can include filtering malicious traffic or null-
+routing the attacked
+
+00:00:19.920 --> 00:00:21.520
+address to protect the wider network.
+
+00:00:22.320 --> 00:00:24.400
+A null-route makes that address unreachable.
+
+00:00:24.400 --> 00:00:30.040
+If your service has a high DDoS risk, review the high-risk
+advisory before relying
+
+00:00:30.040 --> 00:00:31.600
+on standard VPS protection.

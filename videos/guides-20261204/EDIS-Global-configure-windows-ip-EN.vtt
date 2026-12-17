@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.940
+Before changing the IP address, open your VPS Network Info and
+record its assigned
+
+00:00:05.940 --> 00:00:09.240
+address, subnet mask, gateway and DNS settings.
+
+00:00:10.160 --> 00:00:14.140
+Enable VNC and sign in to Windows as an administrator through
+the console.
+
+00:00:14.900 --> 00:00:18.040
+Keep it open because changing the address interrupts Remote
+Desktop.
+
+00:00:19.040 --> 00:00:22.120
+Open Run from the Start menu and enter the command shown.
+
+00:00:23.140 --> 00:00:26.620
+In Network Connections, find the adapter connected to the VPS
+network.
+
+00:00:26.620 --> 00:00:29.040
+Right-click it and select Properties.
+
+00:00:29.780 --> 00:00:34.100
+Select Internet Protocol Version Four, then Properties,
+leaving the protocol
+
+00:00:34.100 --> 00:00:35.120
+checkbox enabled.
+
+00:00:36.000 --> 00:00:38.060
+Choose Use the following IP address.
+
+00:00:38.960 --> 00:00:44.520
+Enter the assigned IPv4 address, subnet mask and default
+gateway exactly as shown in
+
+00:00:44.520 --> 00:00:46.660
+Network Info. Review DNS.
+
+00:00:47.680 --> 00:00:52.040
+If the server belongs to an Active Directory domain, retain
+its required domain DNS
+
+00:00:52.040 --> 00:00:55.980
+servers. The example addresses in this guide are not your
+configuration.
+
+00:00:57.080 --> 00:00:58.400
+Click OK, then Close.
+
+00:00:59.300 --> 00:01:03.380
+Open Command Prompt or PowerShell and run ipconfig.
+
+00:01:03.380 --> 00:01:07.240
+Compare the adapter address, mask and gateway with Network
+Info.
+
+00:01:07.860 --> 00:01:09.900
+Test DNS and outbound connectivity.
+
+00:01:10.840 --> 00:01:14.340
+If something is wrong, correct it through the still-open VNC
+console.
+
+00:01:14.800 --> 00:01:19.420
+From your computer, start a new Remote Desktop connection to
+the new IP address.
+
+00:01:20.160 --> 00:01:21.840
+Keep VNC until this works.
+
+00:01:22.600 --> 00:01:27.720
+Update any DNS records, allowlists, monitoring and saved
+connections that used the
+
+00:01:27.720 --> 00:01:31.440
+old address. Then close the console and disable VNC.

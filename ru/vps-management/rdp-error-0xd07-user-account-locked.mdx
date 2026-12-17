@@ -4,6 +4,8 @@ sidebarTitle: "Ошибка RDP 0xd07"
 description: "Что означает код ошибки RDP 0xd07 в Windows и как разблокировать, восстановить или защитить учётную запись Windows VPS от повторяющихся неудачных входов."
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 При подключении к Windows VPS через удалённый рабочий стол (RDP) может появиться следующее сообщение:
 
 > **Unable to connect**
@@ -13,6 +15,37 @@ description: "Что означает код ошибки RDP 0xd07 в Windows �
 > Error code: **0xd07**
 
 Оно означает, что подключение невозможно: учётная запись заблокирована из-за слишком большого числа попыток входа или смены пароля. Это защитный механизм Windows, часто срабатывающий на общедоступных Windows-серверах.
+
+{/* video-guide:rdp-account-lockout:start */}
+## Видеоинструкция: Устраните блокировку RDP 0xd07 {#video-rdp-account-lockout}
+
+<Tabs sync={false}>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-RU.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-RU-Poster.jpg"
+      label="Устраните блокировку RDP 0xd07"
+      captions="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:19"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-EN.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-EN-Poster.jpg"
+      label="Resolve RDP error 0xd07"
+      captions="/videos/guides-20261204-series3/EDIS-Global-rdp-account-lockout-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:09"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:rdp-account-lockout:end */}
 
 ## Почему это происходит {#why-this-happens}
 

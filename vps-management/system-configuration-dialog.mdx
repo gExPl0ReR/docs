@@ -44,6 +44,37 @@ The System Configuration allows you to control:
 - **Boot Mode:** BIOS or UEFI
 - **TPM:** Disabled or Software TPM (vTPM)
 
+### Additional options when UEFI is selected
+
+When you select **Boot Mode → UEFI**, you can also configure **UEFI Enrolled Keys** and **UEFI NVRAM Reset** in **Boot Settings**.
+
+<Frame caption="UEFI selected with Software TPM. The values shown are examples, not recommended settings for every operating system.">
+  <img src="/images/portal-uefi-boot-settings.png" alt="Boot Settings with UEFI selected, showing Software TPM, UEFI Enrolled Keys and UEFI NVRAM Reset" style={{ maxWidth: "520px", margin: "0 auto" }} />
+</Frame>
+
+#### UEFI Enrolled Keys
+
+This setting controls the use of pre-enrolled keys for **Secure Boot** signature checks. Choose **Yes** when your intended setup requires those keys. This is separate from **Software TPM**; selecting UEFI or TPM alone does not confirm that Secure Boot is active in the guest OS.
+
+#### UEFI NVRAM Reset
+
+Use this control when you intentionally need to reset stored UEFI firmware settings.
+
+| Selection | What happens |
+| --- | --- |
+| **No** | No NVRAM reset is requested. |
+| **During next power cycle** | The reset is scheduled for the next full power cycle of the VPS. |
+
+<Frame caption="UEFI NVRAM Reset offers No or During next power cycle. Selecting an option does not itself power-cycle the VPS.">
+  <img src="/images/portal-uefi-nvram-reset-menu.png" alt="UEFI NVRAM Reset dropdown showing During next power cycle and No" style={{ maxWidth: "520px", margin: "0 auto" }} />
+</Frame>
+
+Click **Apply** to save your selection, then follow the [full power-cycle procedure](/vps-management/power-cycle-or-reboot-a-vps) when you are ready. A normal restart inside the operating system is not a substitute. Keep **No** selected unless you intend to request a reset.
+
+<Warning>
+  Resetting NVRAM can affect booting an existing installation. Back up important data and keep any disk-encryption recovery key available outside the VPS before changing firmware or key settings.
+</Warning>
+
 ### Default behavior
 
 - **BIOS** and **TPM disabled** are the default settings for maximum compatibility.
@@ -52,6 +83,7 @@ The System Configuration allows you to control:
 
 - The installed image and bootloader must support the selected BIOS or UEFI mode
 - Some modern systems (e.g. Windows 11) **require UEFI \+ TPM**
+- **UEFI or vTPM requires Disk Driver → VirtIO. IDE will not work with this configuration.**
 
 ### How settings are applied
 
@@ -104,11 +136,17 @@ For most users, **Cirrus** is sufficient. Windows might perform slightly better 
 The disk driver determines how your VPS’s storage device is presented to the guest operating system:
 
 - **Virtio (Recommended)**: High-performance paravirtualized driver. Requires Virtio drivers (Linux supports this natively; Windows may need drivers).
-- **IDE**: Highly compatible but slower performance.
+- **IDE**: Legacy compatibility option for BIOS with TPM disabled. It does not work with UEFI or vTPM.
 - **SCSI**: Balanced option for certain OS environments.
 
-> **For Mikrotik RouterOS**:\
-> Set **Disk Driver** to **IDE** to ensure compatibility.\
+<Warning>
+  **UEFI or vTPM requires the VirtIO disk driver on EDIS Global VPS. IDE will not work with this configuration.** In **System Configuration**, set **Disk Driver** to **VirtIO**. This is separate from **Network Driver**.
+
+  Before changing an existing installation, make a backup and confirm that the guest OS has the VirtIO storage driver installed. Changing the disk controller without that driver can prevent the OS from booting. If a Windows installer cannot see the disk, load the appropriate VirtIO storage driver instead of switching to IDE. Apply manual hardware changes with a full [power cycle](/vps-management/power-cycle-or-reboot-a-vps).
+</Warning>
+
+> **For Mikrotik RouterOS using BIOS with TPM disabled**:\
+> Set **Disk Driver** to **IDE** if required for image compatibility. With UEFI or vTPM, VirtIO is required.\
 > 📖 [Mikrotik CHR installation guide](https://docs.edisglobal.com/advanced-setup-guides/script-based-mikrotik-router-os-installation-guide-winbox)
 
 ---

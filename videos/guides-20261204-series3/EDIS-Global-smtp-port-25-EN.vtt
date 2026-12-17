@@ -1,0 +1,36 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.340
+Inbound TCP port twenty-five is unrestricted.
+
+00:00:04.820 --> 00:00:10.500
+For VPS instances created on or after February twenty-fourth,
+twenty twenty-five,
+
+00:00:10.500 --> 00:00:15.140
+outbound port twenty-five has a default limit of eight packets
+per second, with an
+
+00:00:15.140 --> 00:00:17.160
+initial burst of sixteen.
+
+00:00:17.160 --> 00:00:19.600
+This counts packets, not email messages.
+
+00:00:19.600 --> 00:00:22.840
+Anti-abuse rules apply to every VPS.
+
+00:00:23.480 --> 00:00:28.900
+A substantiated spam complaint can block outbound port twenty-
+five across all IPv4
+
+00:00:28.900 --> 00:00:31.500
+and IPv6 addresses on that VPS.
+
+00:00:32.220 --> 00:00:36.580
+Exceptions to the default rate limit are discretionary, not a
+paid add-on or a
+
+00:00:36.580 --> 00:00:40.420
+guarantee. Review the full policy before running an email
+service.

@@ -6,6 +6,8 @@ keywords: ["packet loss","understand mtr","understand traceroute"]
 icon: "head-side-brain"
 ---
 
+import { SupportVideo } from "/snippets/support-video.mdx";
+
 import { CtaButton } from "/snippets/cta-button.mdx";
 
 Customers often report packet loss after running traceroute or MTR tests and seeing **80% or even 100% loss on intermediate hops**. In many cases, however, the **final destination shows no packet loss at all**.
@@ -13,6 +15,37 @@ Customers often report packet loss after running traceroute or MTR tests and see
 This article explains how to correctly interpret MTR results and how to distinguish between real connectivity problems and harmless artifacts of how routers handle diagnostic traffic.
 
 ---
+
+{/* video-guide:mtr-diagnostics:start */}
+## Watch the video: Read MTR results without false alarms {#video-mtr-diagnostics}
+
+<Tabs sync={false}>
+  <Tab title="English">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-EN.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-EN-Poster.jpg"
+      label="Read MTR results without false alarms"
+      captions="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-EN.vtt"
+      captionLanguage="en-GB"
+      captionLabel="English"
+      duration="1:04"
+      linkLabel="Open video directly"
+    />
+  </Tab>
+  <Tab title="Русский">
+    <SupportVideo
+      src="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-RU.mp4"
+      poster="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-RU-Poster.jpg"
+      label="Правильно читайте результаты MTR"
+      captions="/videos/guides-20261204-series3/EDIS-Global-mtr-diagnostics-RU.vtt"
+      captionLanguage="ru"
+      captionLabel="Русский"
+      duration="1:03"
+      linkLabel="Открыть видео отдельно"
+    />
+  </Tab>
+</Tabs>
+{/* video-guide:mtr-diagnostics:end */}
 
 ## Quick summary
 

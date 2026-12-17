@@ -43,7 +43,7 @@ Not right away. We provide trial installations. You must enter your own license 
 Use Microsoft Remote Desktop (Windows, macOS, or mobile apps) on port 3389.
 
 **Can I install other Windows versions?**  
-Yes. Custom ISO upload is possible through the KVM panel.
+Yes. Custom ISO upload is possible through the KVM panel. When using **UEFI or vTPM**, **Disk Driver must be VirtIO; IDE will not work**. Windows installers may need the VirtIO storage driver loaded before the disk appears. See the [UEFI, vTPM and disk-driver guide](/vps-management/uefi-vs-bios-and-v-tpm) before changing an existing installation.
 
 **What are common use cases?**  
 Typical scenarios include remote work, software testing, running Windows-only apps, or secure access to a Windows desktop from anywhere.

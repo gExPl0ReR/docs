@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:01.370 --> 00:00:05.730
+Open your VPS and find Traffic Information on the Server
+Information tab.
+
+00:00:05.730 --> 00:00:09.810
+Check traffic used, traffic remaining and the next monthly
+refill.
+
+00:00:10.450 --> 00:00:13.090
+Usage includes incoming plus outgoing data.
+
+00:00:13.750 --> 00:00:17.510
+The shared Traffic Pool balance is separate from traffic
+already assigned to this
+
+00:00:17.510 --> 00:00:17.870
+VPS.
+
+00:00:18.470 --> 00:00:22.970
+After the allowance and approximately five per cent grace are
+exhausted, the VPS
+
+00:00:22.970 --> 00:00:27.850
+stays online but its combined incoming and outgoing rate is
+limited to about one
+
+00:00:27.850 --> 00:00:31.590
+megabit per second. There is no automatic excess-traffic
+charge.
+
+00:00:32.150 --> 00:00:36.030
+Additional assigned traffic or the monthly refill can restore
+full speed.
+
+00:00:36.650 --> 00:00:40.790
+If your shared Pool already has enough traffic, use an
+assignment button for the
+
+00:00:40.790 --> 00:00:45.470
+affected VPS. If it is empty, top up the Pool first, then
+assign traffic.
+
+00:00:46.170 --> 00:00:49.110
+Buying Pool traffic alone does not allocate it to the server.
+
+00:00:49.730 --> 00:00:53.690
+Check the increased allowance; no reboot is needed to remove
+the traffic limit.
+
+00:00:54.330 --> 00:00:59.040
+Enable Auto-Hydration separately for each VPS and choose an
+increment of one
+
+00:00:59.040 --> 00:01:02.430
+hundred, two hundred, three hundred or five hundred gigabytes.
+
+00:01:03.070 --> 00:01:07.290
+At ninety-nine per cent usage it assigns that amount from your
+existing Pool, if
+
+00:01:07.290 --> 00:01:10.810
+enough remains. It does not purchase more traffic
+automatically.
+
+00:01:11.290 --> 00:01:13.910
+Traffic left unassigned in your Pool does not expire.
+
+00:01:14.570 --> 00:01:19.950
+Once assigned to a VPS, any unused amount expires at that
+VPS’s next monthly refill.
+
+00:01:20.450 --> 00:01:22.330
+Assign what you need for the remaining cycle.
+
+00:01:23.170 --> 00:01:26.842
+For repeated monthly shortages, compare the cost of a larger
+plan.
