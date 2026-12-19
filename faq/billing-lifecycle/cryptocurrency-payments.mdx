@@ -1,139 +1,19 @@
 ---
-title: "Pay with cryptocurrency"
+title: "Cryptocurrency payments are temporarily unavailable"
 sidebarTitle: "Cryptocurrency payments"
-description: "Pay with EDIS Global’s own Monero (XMR) integration or Crypto by EDIS Global. Supported networks, payment steps, 10 XMR confirmations, fees and help."
+description: "How to pay an invoice or top up your account while cryptocurrency payments are suspended, and where to get help with a previous transfer."
 ---
 
-import { SupportVideo } from "/snippets/support-video.mdx";
+Due to regulatory requirements, we are unable to offer cryptocurrency payments for the time being. We are working to restore this option through a payment provider fully regulated under MiCA.
 
-**EDIS Global now runs its own Monero (XMR) payment integration.** We operate it on our own infrastructure and no longer rely on a third-party payment processor for Monero payments. XMR payments are available now through the separate **Monero (XMR)** payment option.
+<Note>
+  Do not send funds to a previous payment address or use an old QR code.
+</Note>
 
-For BTC, ETH, TRX, BNB, USDC and USDT, use our **Crypto by EDIS Global** gateway.
+## Paying an invoice or topping up your account
 
-You can use cryptocurrency to pay an invoice or [top up your account credit](/faq/billing-lifecycle/how-to-add-account-credit). Prices and account balances are in EUR; checkout calculates the amount to send in your chosen cryptocurrency.
+Open your invoice in the [Client Portal](https://manage.edisglobal.com/clientarea.php) and choose an available payment method. You can use a credit card, PayPal, Apple Pay, Google Pay or Alipay. See [accepted payment methods](/faq/billing-lifecycle/accepted-payment-methods) for details, including bank transfers for larger account top-ups.
 
-<Frame caption="Crypto by EDIS Global: choose your currency and network. Monero (XMR) uses a separate payment option on the invoice.">
-  <img src="/assets/crypto-by-edis-global-currency-picker.png" alt="Crypto by EDIS Global currency selection showing USDC, USDT, BTC, ETH, TRX and BNB, followed by the network selector." />
-</Frame>
+## If you already sent cryptocurrency
 
-{/* video-guide:crypto-payments:start */}
-## Watch the video: Pay a VPS invoice with cryptocurrency {#video-crypto-payments}
-
-<Tabs sync={false}>
-  <Tab title="English">
-    <SupportVideo
-      src="/videos/guides-20261204/EDIS-Global-crypto-payments-EN.mp4"
-      poster="/videos/guides-20261204/EDIS-Global-crypto-payments-EN-Poster.jpg"
-      label="Pay a VPS invoice with cryptocurrency"
-      captions="/videos/guides-20261204/EDIS-Global-crypto-payments-EN.vtt"
-      captionLanguage="en-GB"
-      captionLabel="English"
-      duration="1:46"
-      linkLabel="Open video directly"
-    />
-  </Tab>
-  <Tab title="Русский">
-    <SupportVideo
-      src="/videos/guides-20261204/EDIS-Global-crypto-payments-RU.mp4"
-      poster="/videos/guides-20261204/EDIS-Global-crypto-payments-RU-Poster.jpg"
-      label="Оплата VPS криптовалютой"
-      captions="/videos/guides-20261204/EDIS-Global-crypto-payments-RU.vtt"
-      captionLanguage="ru"
-      captionLabel="Русский"
-      duration="1:46"
-      linkLabel="Открыть видео отдельно"
-    />
-  </Tab>
-</Tabs>
-{/* video-guide:crypto-payments:end */}
-
-## Supported currencies and blockchains
-
-Across both payment options, we support **seven currencies on five blockchains**. Monero uses its own integration; the other nine currency/network combinations use **Crypto by EDIS Global**.
-
-| Currency | Blockchain | Transfer type |
-| --- | --- | --- |
-| Monero (XMR) | Monero | Native XMR; separate Monero (XMR) checkout |
-| Bitcoin (BTC) | Bitcoin | Native BTC, on-chain |
-| Ether (ETH) | Ethereum | Native ETH |
-| TRON (TRX) | Tron | Native TRX |
-| BNB | BNB Smart Chain (BSC) | Native BNB |
-| USD Coin (USDC) | Ethereum | ERC-20 |
-| USDC (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
-| Tether (USDT) | Ethereum | ERC-20 |
-| Tether (USDT) | Tron | TRC-20 |
-| USDT (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
-
-For **USDT**, select Ethereum (ERC-20), Tron (TRC-20), or BNB Smart Chain (BEP-20). For **USDC**, select Ethereum (ERC-20) or BNB Smart Chain (BEP-20).
-
-EDIS Global accepts only the currency and network combinations offered in checkout. A matching ticker alone is not enough.
-
-<Warning>
-  The withdrawal network in your wallet or exchange must match the network selected in checkout. Sending a supported currency on another network does not make it a supported payment. Transfers using the wrong network or token may not be recoverable.
-</Warning>
-
-## How to pay with Monero (XMR)
-
-1. Sign in to the [Client Portal](https://manage.edisglobal.com/clientarea.php) and open your unpaid invoice.
-2. Select **Monero (XMR)** and open **Pay with Monero (XMR)**.
-3. Send the exact XMR amount to the Monero address or QR code shown for this invoice. Cover sending fees separately and follow the expiry time displayed in the Monero checkout. Do not reuse an address or quote from an earlier invoice.
-4. Keep the checkout open or return to it to check the payment status. **XMR payments require at least 10 blockchain confirmations and must be unlocked before EDIS Global credits them.** Once the confirmed payment covers the amount due, EDIS Global marks the invoice paid automatically.
-
-<Frame caption="Illustration based on the Monero invoice and checkout screens. Values are examples; the address and QR code are placeholders. Always use your own invoice's checkout.">
-  <img src="/assets/monero-xmr-payment-walkthrough.png" alt="Two-step Monero payment illustration: select Monero (XMR) on the invoice and click Pay with Monero (XMR), then use the checkout amount, address controls, expiry timer and payment status." />
-</Frame>
-
-### Understanding the Monero checkout
-
-| Field | What it means |
-| --- | --- |
-| **XMR remaining** | The amount still requested by this checkout. Send XMR on the Monero mainnet and cover your wallet's network fee separately. |
-| **Copy address / Open wallet** | Use the address or wallet link from your current invoice. The illustration above contains no usable address or QR code. |
-| **Quote expires in** | Time remaining to use this payment quote. Follow the countdown in your own checkout. If you have already sent funds when it expires, contact support before sending another payment. |
-| **Detected** | Funds seen by the integration, which may still be awaiting confirmations or unlock. Detection alone does not mark the invoice paid. |
-| **Confirmed and eligible** | Funds that have met the confirmation and eligibility checks. The full requested amount must have at least **10 confirmations** and be **unlocked** before the invoice can be marked paid. |
-
-A detected payment can still be awaiting confirmations. Confirmation time depends on the Monero network and is not a fixed number of minutes. If you have already sent the payment, check its status or contact support before paying again.
-
-## How to pay with Crypto by EDIS Global
-
-These steps apply to BTC, ETH, TRX, BNB, USDC and USDT:
-
-<Steps>
-  <Step title="Open your invoice">
-    Sign in to the [Client Portal](https://manage.edisglobal.com/clientarea.php), open the unpaid invoice and select **Crypto by EDIS Global**.
-  </Step>
-  <Step title="Select the currency and network">
-    Select your currency, then select the network used by your wallet or exchange. Review the amount, network and payment instructions before continuing.
-  </Step>
-  <Step title="Send the payment">
-    Use the address or QR code displayed for this payment. Send the exact cryptocurrency amount shown and cover your wallet or exchange's sending fees separately, so the full requested amount reaches the payment address.
-
-    Payment instructions and the quoted exchange rate are valid for **12 hours**, as shown by the checkout timer. Use the current instructions for this invoice each time you pay. Do not save an address for future payments or reuse one from another invoice.
-  </Step>
-  <Step title="Wait for confirmation">
-    Checkout tracks the payment. The invoice becomes paid once the required amount has been credited following blockchain confirmation. Sending a transaction or receiving a transaction ID does not by itself mark the invoice as paid.
-
-    Bitcoin currently requires **3 confirmations**. See [blockchain confirmations](/faq/billing-lifecycle/cryptocurrency-payments-confirmation-guide-edis-global) for the delays on each supported network.
-  </Step>
-</Steps>
-
-If you change the currency or network, or the payment window expires, use the new instructions shown in checkout. If you have already sent funds, check the payment status or contact support before starting another payment.
-
-## Fees and exchange rates
-
-**EDIS Global adds no surcharge to cryptocurrency payments.** Your wallet or exchange may charge a withdrawal fee, and blockchain network fees still apply.
-
-Checkout converts the EUR invoice amount into the selected cryptocurrency when it creates the payment instructions. The quoted rate stays fixed for that payment window. USDT and USDC amounts are also converted from EUR; do not treat a EUR amount as the same number of USDT or USDC. See [currency conversion](/faq/billing-lifecycle/automatic-currency-conversion).
-
-## Account credit and renewals
-
-To prepay for future invoices, use **Billing → Add Funds** in the Client Portal and select **Crypto by EDIS Global**. This creates a top-up invoice with its own checkout instructions. We do not provide a permanent deposit address for account credit.
-
-Cryptocurrency payments require you to send funds from your wallet. For automatic renewal payments, maintain sufficient EUR account credit before renewal invoices are created. Credit added after an invoice already exists must be [applied to that invoice manually](/faq/billing-lifecycle/pay-invoices-from-credit-balance).
-
-## Payment problems and refunds
-
-If a payment is late, short, duplicated or not appearing on the invoice, see [cryptocurrency payment help](/faq/billing-lifecycle/cryptocurrency-payment-help). Contact EDIS Global Support with the invoice number, currency, blockchain and transaction ID (TXID).
-
-EDIS Global handles refund requests under our [cancellation and refund policy](/faq/billing-lifecycle/cancellation-and-refund-policy#cryptocurrency-refunds). For a payment made through an earlier payment gateway, contact us with the original invoice number, TXID and payment reference so we can locate the correct payment record.
+Check the invoice status before paying again. If the payment is missing, late or duplicated, [contact support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, currency, network and transaction ID (TXID).
