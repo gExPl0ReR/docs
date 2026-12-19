@@ -6,8 +6,6 @@ description: "Настройте узел Monero с pruning на VPS EDIS Global
 
 Собственный узел Monero хранит копию блокчейна, передаёт транзакции и блоки и позволяет подключать кошелёк к подконтрольной вам инфраструктуре. В руководстве используется **Debian 13** на **VPS EDIS Global** и включается pruning — сокращение объёма хранимых данных блокчейна.
 
-EDIS Global использует узел с pruning для собственной [интеграции платежей Monero](/ru/faq/billing-lifecycle/cryptocurrency-payments). Настройка ниже основана на этом развёртывании и адаптирована для отдельного клиентского VPS.
-
 <Note>
   **Отведите достаточно времени на первую синхронизацию.** Наш узел с pruning синхронизировался с сетью Monero почти сутки. У вас процесс может идти быстрее или медленнее в зависимости от CPU, дисков, пиров и сети. Pruning снижает требования к хранилищу, но не делает начальную синхронизацию мгновенной.
 </Note>
@@ -365,7 +363,6 @@ curl --fail --silent --show-error http://127.0.0.1:18089/get_info
 
 ## Связанная документация {#related-documentation}
 
-- [Оплата счетов EDIS Global криптовалютой](/ru/faq/billing-lifecycle/cryptocurrency-payments)
 - [Статистика трафика VPS и пополнение](/ru/faq/traffic-bandwidth/traffic-stats-refill-explained)
 - [Настройка межсетевого экрана UFW](/ru/advanced-setup-guides/ufw-uncomplicated-firewall-howto)
 - [Официальные загрузки Monero](https://www.getmonero.org/downloads/)

@@ -6,8 +6,6 @@ description: "Set up a pruned Monero node on an EDIS Global VPS with Debian 13, 
 
 Run your own Monero node to keep a copy of the blockchain, relay transactions and blocks, and connect your wallet to infrastructure you control. This guide uses **Debian 13** on an **EDIS Global VPS** and enables pruning to reduce disk usage.
 
-EDIS Global operates a pruned node for its own [Monero payment integration](/faq/billing-lifecycle/cryptocurrency-payments). The setup below draws on that deployment, adapted for a standalone customer VPS.
-
 <Note>
   **Allow plenty of time for the first synchronization.** Our own pruned node took almost a day to synchronize with the Monero network. Your result may be faster or slower depending on CPU, storage performance, peers and network conditions. Pruning reduces storage requirements; it does not make the initial synchronization instant.
 </Note>
@@ -365,7 +363,6 @@ See [Monero's pruning overview](https://www.getmonero.org/resources/moneropedia/
 
 ## Related documentation
 
-- [Paying EDIS Global invoices with cryptocurrency](/faq/billing-lifecycle/cryptocurrency-payments)
 - [VPS traffic statistics and refills](/faq/traffic-bandwidth/traffic-stats-refill-explained)
 - [UFW firewall walkthrough](/advanced-setup-guides/ufw-uncomplicated-firewall-howto)
 - [Official Monero downloads](https://www.getmonero.org/downloads/)
