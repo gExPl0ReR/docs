@@ -1,19 +1,78 @@
 ---
-title: "Cryptocurrency payments are temporarily unavailable"
+title: "Pay with cryptocurrency"
 sidebarTitle: "Cryptocurrency payments"
-description: "How to pay an invoice or top up your account while cryptocurrency payments are suspended, and where to get help with a previous transfer."
+description: "Pay a VPS invoice or top up account credit with BTC, ETH, TRX, BNB, USDC or USDT. Check the network, fees and payment window before sending."
 ---
 
-Due to regulatory requirements, we are unable to offer cryptocurrency payments for the time being. We are working to restore this option through a payment provider fully regulated under MiCA.
+Open your invoice and select **Crypto by EDIS Global** to pay with BTC, ETH, TRX, BNB, USDC or USDT.
 
-<Note>
-  Do not send funds to a previous payment address or use an old QR code.
-</Note>
+You can also [top up your account credit](/faq/billing-lifecycle/how-to-add-account-credit). Prices and account balances are in EUR. Checkout calculates the amount to send in your chosen cryptocurrency.
 
-## Paying an invoice or topping up your account
+<Frame caption="Choose your currency, then select the network used by your wallet or exchange.">
+  <img src="/assets/crypto-by-edis-global-currency-picker.png" alt="Crypto by EDIS Global currency selection showing USDC, USDT, BTC, ETH, TRX and BNB, followed by the network selector." />
+</Frame>
 
-Open your invoice in the [Client Portal](https://manage.edisglobal.com/clientarea.php) and choose an available payment method. You can use a credit card, PayPal, Apple Pay, Google Pay or Alipay. See [accepted payment methods](/faq/billing-lifecycle/accepted-payment-methods) for details, including bank transfers for larger account top-ups.
+## Supported currencies and blockchains
 
-## If you already sent cryptocurrency
+Choose from **six currencies on four blockchains**. The table lists all nine supported combinations.
 
-Check the invoice status before paying again. If the payment is missing, late or duplicated, [contact support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, currency, network and transaction ID (TXID).
+| Currency | Blockchain | Transfer type |
+| --- | --- | --- |
+| Bitcoin (BTC) | Bitcoin | Native BTC, on-chain |
+| Ether (ETH) | Ethereum | Native ETH |
+| TRON (TRX) | Tron | Native TRX |
+| BNB | BNB Smart Chain (BSC) | Native BNB |
+| USD Coin (USDC) | Ethereum | ERC-20 |
+| USDC (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
+| Tether (USDT) | Ethereum | ERC-20 |
+| Tether (USDT) | Tron | TRC-20 |
+| USDT (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
+
+<Warning>
+  Match the currency and network in your wallet or exchange to the ones shown in checkout. For example, USDT on Tron (TRC-20) and USDT on Ethereum (ERC-20) use different networks. Transfers on the wrong network may be unrecoverable.
+</Warning>
+
+<span id="paying-an-invoice-or-topping-up-your-account" />
+
+## How to pay with Crypto by EDIS Global
+
+<Steps>
+  <Step title="Open your invoice">
+    Sign in to the [Client Portal](https://manage.edisglobal.com/clientarea.php), open the unpaid invoice and select **Crypto by EDIS Global**.
+  </Step>
+  <Step title="Select the currency and network">
+    Select your currency, then select the network used by your wallet or exchange. Review the amount, network and payment instructions before continuing.
+  </Step>
+  <Step title="Send the payment">
+    Use the address or QR code displayed for this payment. Send the exact cryptocurrency amount shown and cover your wallet or exchange's sending fees separately, so the full requested amount reaches the payment address.
+
+    Payment instructions and the quoted exchange rate are valid for **12 hours**, as shown by the checkout timer. Use the current instructions for this invoice each time you pay. Do not save an address for future payments or reuse one from another invoice.
+  </Step>
+  <Step title="Wait for confirmation">
+    Checkout tracks the payment. The invoice becomes paid once the required amount has been credited following blockchain confirmation. Sending a transaction or receiving a transaction ID does not by itself mark the invoice as paid.
+
+    Bitcoin currently requires **3 confirmations**. See [blockchain confirmations](/faq/billing-lifecycle/cryptocurrency-payments-confirmation-guide-edis-global) for the delays on each supported network.
+  </Step>
+</Steps>
+
+If you change the currency or network, or the payment window expires, use the new instructions shown in checkout. If you have already sent funds, check the payment status or contact support before starting another payment.
+
+## Fees and exchange rates
+
+**Only USDT on Tron (TRC-20) carries a €2.21 fee.** Checkout includes it in the amount shown. Cover any wallet, exchange or network fees separately.
+
+Checkout converts your EUR invoice to the selected cryptocurrency and fixes the rate for **12 hours**. A €10 invoice may require more or less than 10 USDT or USDC. Use the amount shown in checkout. See [currency conversion](/faq/billing-lifecycle/automatic-currency-conversion).
+
+## Account credit and renewals
+
+To prepay for future invoices, use **Billing → Add Funds** in the Client Portal and select **Crypto by EDIS Global**. This creates a top-up invoice with its own checkout instructions. We do not provide a permanent deposit address for account credit.
+
+Cryptocurrency payments require you to send funds from your wallet. For automatic renewal payments, maintain sufficient EUR account credit before renewal invoices are created. Credit added after an invoice already exists must be [applied to that invoice manually](/faq/billing-lifecycle/pay-invoices-from-credit-balance).
+
+<span id="if-you-already-sent-cryptocurrency" />
+
+## Payment problems and refunds
+
+If a payment is late, short, duplicated or not appearing on the invoice, see [cryptocurrency payment help](/faq/billing-lifecycle/cryptocurrency-payment-help). Contact EDIS Global Support with the invoice number, currency, blockchain and transaction ID (TXID).
+
+EDIS Global handles refund requests under our [cancellation and refund policy](/faq/billing-lifecycle/cancellation-and-refund-policy#cryptocurrency-refunds). For a payment made through an earlier payment gateway, contact us with the original invoice number, TXID and payment reference so we can locate the correct payment record.

@@ -1,17 +1,57 @@
 ---
 title: "Blockchain confirmations for cryptocurrency payments"
 sidebarTitle: "Blockchain confirmations"
-description: "How to check a previous cryptocurrency transfer when the blockchain shows a confirmation but your invoice still shows an unpaid balance."
+description: "Check confirmation delays for Bitcoin, Ethereum, Tron and BNB Smart Chain and track your payment with a transaction ID."
 ---
 
-<Note>
-  Cryptocurrency payments are [temporarily unavailable](/faq/billing-lifecycle/cryptocurrency-payments). Do not send funds to a previous payment address or use an old QR code.
-</Note>
+Your wallet may show a transfer before the network confirms it. **Crypto by EDIS Global** credits your invoice after the required confirmations.
 
-## How to check a previous payment
+## Confirmation delays for Crypto by EDIS Global
 
-A blockchain confirmation means a network has recorded your transaction. It does not show whether the payment was applied to your EDIS Global invoice.
+For Bitcoin, Ethereum, Tron and BNB Smart Chain, our gateway uses Dfns blockchain infrastructure to detect confirmed incoming payments. Dfns defines **confirmation delay** as the number of additional blocks after the block containing the transaction, before the transaction is indexed.
 
-1. Check your wallet or exchange history for the transfer status and transaction ID (TXID).
-2. Open the invoice in the [Client Portal](https://manage.edisglobal.com/clientarea.php) and check the remaining balance.
-3. If the invoice still shows **Unpaid**, [contact support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, currency, network, amount and TXID before paying again.
+| Blockchain | Accepted currencies | Additional blocks after inclusion |
+| --- | --- | --- |
+| Bitcoin | BTC | 2 |
+| Ethereum | ETH, USDC (ERC-20), USDT (ERC-20) | 12 |
+| Tron | TRX, USDT (TRC-20) | 19 |
+| BNB Smart Chain (BSC) | BNB, Binance-Peg USDC and USDT (BEP-20) | 5 |
+
+See [Dfns supported networks](https://docs.dfns.co/networks) for the latest confirmation delays.
+
+### Why Bitcoin shows 3 confirmations
+
+For Bitcoin, the block containing the transaction counts as its first confirmation. The **2 additional blocks** in the table therefore correspond to **3 confirmations in total**.
+
+Wallets may display confirmation counts differently. EDIS Global marks the invoice as paid once the confirmed, credited amount covers the outstanding balance.
+
+## How long does confirmation take?
+
+Confirmation time depends on the blockchain, network conditions and the sending wallet or exchange. An exchange may also delay broadcasting a withdrawal. A block count does not guarantee payment within a fixed number of minutes.
+
+Allow time for both blockchain indexing and the invoice status to update. EDIS Global begins provisioning new services after payment confirmation.
+
+<span id="how-to-check-a-previous-payment" />
+
+## Check your payment
+
+1. Open the invoice and its cryptocurrency checkout to check the payment status, credited amount and any remaining balance.
+2. Find the transaction ID (TXID) in your wallet or exchange withdrawal history.
+3. Look up the TXID in the explorer for the network you used.
+
+| Blockchain | Explorer |
+| --- | --- |
+| Bitcoin | [Blockchain.com](https://www.blockchain.com/explorer) |
+| Ethereum | [Etherscan](https://etherscan.io) |
+| Tron | [Tronscan](https://tronscan.org) |
+| BNB Smart Chain | [BscScan](https://bscscan.com) |
+
+Check the destination, currency or token, network, amount and transaction status. A completed withdrawal to the wrong address, token or network cannot automatically pay the invoice.
+
+## Confirmed transaction, but the invoice is still unpaid?
+
+A short payment leaves an ordinary service invoice unpaid until its remaining balance is covered. A late payment or a payment sent using superseded instructions may need manual review.
+
+If the transaction has confirmed and the invoice has not updated, contact EDIS Global Support with your invoice number, TXID, currency and blockchain. Check the [payment help guide](/faq/billing-lifecycle/cryptocurrency-payment-help) before sending another payment.
+
+For the complete list of accepted combinations, see [supported currencies and blockchains](/faq/billing-lifecycle/cryptocurrency-payments#supported-currencies-and-blockchains).
