@@ -10,6 +10,8 @@ sidebarTitle: DNS leak tests
 
 When you run DNS leak tests like **dnsleaktest.com** or **whoer.net**, you may sometimes notice that detected DNS servers are **not located in the same country as your VPS**.
 
+Use the [BOGON VPN test](https://bogon.com/vpn) to compare your DNS resolver’s network with the network carrying your web traffic. If your VPS uses a third-party resolver such as Cloudflare, the networks can differ without a DNS leak.
+
 ### 🛡️ Why is this happening?
 
 At **EDIS Global**, we use **fast and secure Anycast DNS servers** provided by **Cloudflare**, specifically **1.1.1.1** and **1.0.0.1**, to handle DNS resolution on our VPS.  
