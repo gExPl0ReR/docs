@@ -1,57 +1,47 @@
 ---
 title: "Blockchain confirmations for cryptocurrency payments"
 sidebarTitle: "Blockchain confirmations"
-description: "Check confirmation delays for Bitcoin, Ethereum, Tron and BNB Smart Chain and track your payment with a transaction ID."
+description: "Check what Confirming means on CoinGate, how to track a cryptocurrency transfer and who to contact if your EDIS Global invoice is still unpaid."
 ---
 
-Your wallet may show a transfer before the network confirms it. **Crypto by EDIS Global** credits your invoice after the required confirmations.
+For **Crypto via CoinGate**, check the original CoinGate order and your EDIS Global invoice. Your wallet can show a transfer as sent while CoinGate is still waiting for confirmation.
 
-## Confirmation delays for Crypto by EDIS Global
+## CoinGate payment status
 
-For Bitcoin, Ethereum, Tron and BNB Smart Chain, our gateway uses Dfns blockchain infrastructure to detect confirmed incoming payments. Dfns defines **confirmation delay** as the number of additional blocks after the block containing the transaction, before the transaction is indexed.
+- **Confirming** means CoinGate has detected the payment. Wait for the required network confirmations. Do not send the payment again.
+- **Paid** means CoinGate has confirmed the payment. Check that the invoice in your [Client Portal](https://manage.edisglobal.com/clientarea.php) also shows **Paid**.
 
-| Blockchain | Accepted currencies | Additional blocks after inclusion |
-| --- | --- | --- |
-| Bitcoin | BTC | 2 |
-| Ethereum | ETH, USDC (ERC-20), USDT (ERC-20) | 12 |
-| Tron | TRX, USDT (TRC-20) | 19 |
-| BNB Smart Chain (BSC) | BNB, Binance-Peg USDC and USDT (BEP-20) | 5 |
-
-See [Dfns supported networks](https://docs.dfns.co/networks) for the latest confirmation delays.
-
-### Why Bitcoin shows 3 confirmations
-
-For Bitcoin, the block containing the transaction counts as its first confirmation. The **2 additional blocks** in the table therefore correspond to **3 confirmations in total**.
-
-Wallets may display confirmation counts differently. EDIS Global marks the invoice as paid once the confirmed, credited amount covers the outstanding balance.
+CoinGate tracks payments on the [currency and network you selected](/faq/billing-lifecycle/cryptocurrency-payments#supported-currencies-and-blockchains). For Bitcoin Lightning, check the payment in your Lightning wallet and on CoinGate. The Bitcoin block counts below apply only to on-chain payments through **Crypto by EDIS Global**.
 
 ## How long does confirmation take?
 
-Confirmation time depends on the blockchain, network conditions and the sending wallet or exchange. An exchange may also delay broadcasting a withdrawal. A block count does not guarantee payment within a fixed number of minutes.
-
-Allow time for both blockchain indexing and the invoice status to update. EDIS Global begins provisioning new services after payment confirmation.
+Confirmation time depends on the network and how busy it is. Your exchange may also take time to send a withdrawal. EDIS Global begins provisioning after payment confirmation.
 
 <span id="how-to-check-a-previous-payment" />
 
 ## Check your payment
 
-1. Open the invoice and its cryptocurrency checkout to check the payment status, credited amount and any remaining balance.
-2. Find the transaction ID (TXID) in your wallet or exchange withdrawal history.
-3. Look up the TXID in the explorer for the network you used.
-
-| Blockchain | Explorer |
-| --- | --- |
-| Bitcoin | [Blockchain.com](https://www.blockchain.com/explorer) |
-| Ethereum | [Etherscan](https://etherscan.io) |
-| Tron | [Tronscan](https://tronscan.org) |
-| BNB Smart Chain | [BscScan](https://bscscan.com) |
-
-Check the destination, currency or token, network, amount and transaction status. A completed withdrawal to the wrong address, token or network cannot automatically pay the invoice.
+1. Compare the currency, network, destination, amount received and any required memo or tag with the payment instructions.
+2. For an on-chain transfer, find the transaction ID (TXID) in your wallet or exchange withdrawal history. Open the transaction in the explorer for that network.
+3. If you sent the wrong currency or used another network, [check whether CoinGate can return the funds](/faq/billing-lifecycle/cryptocurrency-payments#wrong-currency-or-network).
 
 ## Confirmed transaction, but the invoice is still unpaid?
 
-A short payment leaves an ordinary service invoice unpaid until its remaining balance is covered. A late payment or a payment sent using superseded instructions may need manual review.
+If the transaction is confirmed on the network but the order has not updated, follow [CoinGate's payment status guide](https://support.coingate.com/hc/en-us/articles/30498913814044-I-sent-the-payment-but-the-order-has-not-updated-What-should-I-do). Keep your CoinGate order ID and TXID.
 
-If the transaction has confirmed and the invoice has not updated, contact EDIS Global Support with your invoice number, TXID, currency and blockchain. Check the [payment help guide](/faq/billing-lifecycle/cryptocurrency-payment-help) before sending another payment.
+If CoinGate shows **Paid** and your EDIS Global invoice is still unpaid, [contact EDIS Global Support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, order ID, currency, network and transaction reference. Check with support before paying again.
 
-For the complete list of accepted combinations, see [supported currencies and blockchains](/faq/billing-lifecycle/cryptocurrency-payments#supported-currencies-and-blockchains).
+## Confirmation delays for Crypto by EDIS Global
+
+Use the following table **only if your invoice explicitly says Crypto by EDIS Global**. This separate gateway uses [Dfns confirmation delays](https://docs.dfns.co/networks). These counts do not apply to CoinGate.
+
+| Blockchain | Additional blocks after inclusion | Explorer |
+| --- | --- | --- |
+| Bitcoin | 2 | [Blockchain.com](https://www.blockchain.com/explorer) |
+| Ethereum | 12 | [Etherscan](https://etherscan.io) |
+| TRON | 19 | [Tronscan](https://tronscan.org) |
+| BNB Smart Chain | 5 | [BscScan](https://bscscan.com) |
+
+### Why Bitcoin shows 3 confirmations
+
+On this gateway, the block that includes the Bitcoin transaction counts as the first confirmation. Two additional blocks bring the total to **3 confirmations**.
