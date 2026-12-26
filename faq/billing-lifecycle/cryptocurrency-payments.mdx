@@ -1,78 +1,88 @@
 ---
 title: "Pay with cryptocurrency"
 sidebarTitle: "Cryptocurrency payments"
-description: "Pay a VPS invoice or top up account credit with BTC, ETH, TRX, BNB, USDC or USDT. Check the network, fees and payment window before sending."
+description: "Check which currencies and networks you can use with CoinGate, what fees apply and how to request a refund if you sent the wrong coin or used the wrong network."
 ---
 
-Open your invoice and select **Crypto by EDIS Global** to pay with BTC, ETH, TRX, BNB, USDC or USDT.
-
-You can also [top up your account credit](/faq/billing-lifecycle/how-to-add-account-credit). Prices and account balances are in EUR. Checkout calculates the amount to send in your chosen cryptocurrency.
-
-<Frame caption="Choose your currency, then select the network used by your wallet or exchange.">
-  <img src="/assets/crypto-by-edis-global-currency-picker.png" alt="Crypto by EDIS Global currency selection showing USDC, USDT, BTC, ETH, TRX and BNB, followed by the network selector." />
-</Frame>
+To pay an invoice or [top up your account credit](/faq/billing-lifecycle/how-to-add-account-credit), select **Crypto via CoinGate** in the [Client Portal](https://manage.edisglobal.com/clientarea.php). Your invoice is in EUR. CoinGate shows how much cryptocurrency to send.
 
 ## Supported currencies and blockchains
 
-Choose from **six currencies on four blockchains**. The table lists all nine supported combinations.
+Choose from 12 currencies. If you see only six currencies, select **Show 6 more currencies**. Use only a currency and network offered for your order on CoinGate.
 
-| Currency | Blockchain | Transfer type |
-| --- | --- | --- |
-| Bitcoin (BTC) | Bitcoin | Native BTC, on-chain |
-| Ether (ETH) | Ethereum | Native ETH |
-| TRON (TRX) | Tron | Native TRX |
-| BNB | BNB Smart Chain (BSC) | Native BNB |
-| USD Coin (USDC) | Ethereum | ERC-20 |
-| USDC (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
-| Tether (USDT) | Ethereum | ERC-20 |
-| Tether (USDT) | Tron | TRC-20 |
-| USDT (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
+| Currency | Available networks |
+| --- | --- |
+| **USDC** (USD Coin) | Base, Solana, BNB Smart Chain (BEP-20), Polygon, Arbitrum, Optimism, Ethereum (ERC-20) |
+| **EURC** (Euro Coin) | Ethereum (ERC-20) |
+| **BTC** (Bitcoin) | Bitcoin, Lightning (choose on CoinGate) |
+| **ETH** (Ether) | Ethereum, Base, Arbitrum, Optimism, BNB Smart Chain (BEP-20) |
+| **TRX** (TRON) | TRON |
+| **BNB** | BNB Smart Chain (BEP-20), Ethereum (ERC-20) |
+| **SOL** (Solana) | Solana |
+| **LTC** (Litecoin) | Litecoin |
+| **XRP** | XRP Ledger |
+| **BCH** (Bitcoin Cash) | Bitcoin Cash |
+| **DOGE** (Dogecoin) | Dogecoin |
+| **POL** (Polygon) | Polygon, Ethereum (ERC-20) |
 
 <Warning>
-  Match the currency and network in your wallet or exchange to the ones shown in checkout. For example, USDT on Tron (TRC-20) and USDT on Ethereum (ERC-20) use different networks. Transfers on the wrong network may be unrecoverable.
+  **You cannot pay with USDT (Tether) or XMR (Monero) through CoinGate.** Never send USDT to a USDC or TRX payment address. Even if the address looks the same, the network must match. For example, if you select USDC on Base, choose Base when withdrawing USDC.
 </Warning>
 
-<span id="paying-an-invoice-or-topping-up-your-account" />
+[Already sent the wrong currency or used the wrong network?](#wrong-currency-or-network)
 
-## How to pay with Crypto by EDIS Global
+<span id="paying-an-invoice-or-topping-up-your-account" />
+<span id="how-to-pay-with-crypto-by-edis-global" />
+
+## How to pay with CoinGate
+
+<Frame caption="Choose your currency, then check the networks available for that currency.">
+  <img src="/images/coingate-currency-picker.webp" alt="The expanded EDIS Global currency picker showing all 12 CoinGate payment options." />
+</Frame>
 
 <Steps>
-  <Step title="Open your invoice">
-    Sign in to the [Client Portal](https://manage.edisglobal.com/clientarea.php), open the unpaid invoice and select **Crypto by EDIS Global**.
+  <Step title="Choose the currency and network">
+    Open your unpaid invoice and select **Crypto via CoinGate**. Choose your currency and network, review the acknowledgement and select **Continue to CoinGate**. For Bitcoin Lightning, select **Lightning** on CoinGate.
   </Step>
-  <Step title="Select the currency and network">
-    Select your currency, then select the network used by your wallet or exchange. Review the amount, network and payment instructions before continuing.
+  <Step title="Check the payment details">
+    Enter the requested details on CoinGate. Check the currency, network, amount and payment deadline. Use only the address or QR code for this order. Include any memo or destination tag shown.
   </Step>
-  <Step title="Send the payment">
-    Use the address or QR code displayed for this payment. Send the exact cryptocurrency amount shown and cover your wallet or exchange's sending fees separately, so the full requested amount reaches the payment address.
-
-    Payment instructions and the quoted exchange rate are valid for **12 hours**, as shown by the checkout timer. Use the current instructions for this invoice each time you pay. Do not save an address for future payments or reuse one from another invoice.
+  <Step title="Send the exact amount">
+    Check the amount your wallet or exchange will deliver after fees. It must match the total shown by CoinGate. Never reuse payment details from an earlier invoice.
   </Step>
-  <Step title="Wait for confirmation">
-    Checkout tracks the payment. The invoice becomes paid once the required amount has been credited following blockchain confirmation. Sending a transaction or receiving a transaction ID does not by itself mark the invoice as paid.
-
-    Bitcoin currently requires **3 confirmations**. See [blockchain confirmations](/faq/billing-lifecycle/cryptocurrency-payments-confirmation-guide-edis-global) for the delays on each supported network.
+  <Step title="Check the status">
+    Keep the CoinGate order link and your transaction ID (TXID). Once CoinGate confirms payment, check that your EDIS Global invoice shows **Paid**. If it still shows **Unpaid**, [check the payment status](/faq/billing-lifecycle/cryptocurrency-payment-help) before sending anything else.
   </Step>
 </Steps>
 
-If you change the currency or network, or the payment window expires, use the new instructions shown in checkout. If you have already sent funds, check the payment status or contact support before starting another payment.
-
 ## Fees and exchange rates
 
-**Only USDT on Tron (TRC-20) carries a €2.21 fee.** Checkout includes it in the amount shown. Cover any wallet, exchange or network fees separately.
+**EDIS Global does not add a sweeping fee to CoinGate payments.** CoinGate includes any [service fee](https://support.coingate.com/hc/en-us/articles/4402456264850-Why-does-CoinGate-charge-service-fee) in the total it displays. This fee can vary by network. Pay your wallet or exchange's sending fee separately.
 
-Checkout converts your EUR invoice to the selected cryptocurrency and fixes the rate for **12 hours**. A €10 invoice may require more or less than 10 USDT or USDC. Use the amount shown in checkout. See [currency conversion](/faq/billing-lifecycle/automatic-currency-conversion).
+Use the exchange rate and timer on the CoinGate payment page. If the quote expires before you send funds, reopen your invoice for a new quote. If you have already sent funds, check the original order before paying again.
+
+## Wrong currency or network
+
+CoinGate may be able to return a mistaken payment, including USDT sent by accident. **Recovery is not guaranteed.** If the currency or network is unsupported, the funds may be inaccessible. CoinGate can tell you whether recovery is possible and whether a fee applies.
+
+1. Reopen the **original CoinGate payment page**. Under **Find my payment**, enter the transaction hash (TXID) from your wallet or exchange.
+2. If CoinGate offers a refund, enter your email and a receiving address for the **currency and network you actually used**. For example, if you sent USDC on Polygon by mistake, the return address must accept USDC on Polygon.
+3. Confirm the request on CoinGate using the code sent to your checkout email. Track the refund on the same payment page.
+
+If the transfer is confirmed but the form is unavailable, [contact CoinGate Support](https://support.coingate.com/hc/en-us/requests/new) with your CoinGate order ID, TXID, currency and network. If you lost the payment link, ask EDIS Global Support for it and include your invoice number.
+
+A refund does not settle your EDIS Global invoice. Check its status before trying again. See [CoinGate's guide to payments sent in the wrong currency](https://support.coingate.com/hc/en-us/articles/30498933617308-I-paid-with-the-wrong-cryptocurrency-What-now).
 
 ## Account credit and renewals
 
-To prepay for future invoices, use **Billing → Add Funds** in the Client Portal and select **Crypto by EDIS Global**. This creates a top-up invoice with its own checkout instructions. We do not provide a permanent deposit address for account credit.
+To prepay for future invoices, use **Billing → Add Funds** in the Client Portal and select **Crypto via CoinGate**. Each top-up has its own payment instructions. We do not provide a permanent deposit address.
 
-Cryptocurrency payments require you to send funds from your wallet. For automatic renewal payments, maintain sufficient EUR account credit before renewal invoices are created. Credit added after an invoice already exists must be [applied to that invoice manually](/faq/billing-lifecycle/pay-invoices-from-credit-balance).
+For automatic renewal payments, maintain sufficient EUR account credit before renewal invoices are created. Credit added after an invoice already exists must be [applied to that invoice manually](/faq/billing-lifecycle/pay-invoices-from-credit-balance).
 
 <span id="if-you-already-sent-cryptocurrency" />
 
 ## Payment problems and refunds
 
-If a payment is late, short, duplicated or not appearing on the invoice, see [cryptocurrency payment help](/faq/billing-lifecycle/cryptocurrency-payment-help). Contact EDIS Global Support with the invoice number, currency, blockchain and transaction ID (TXID).
+For late, short, duplicate or missing payments, see [cryptocurrency payment help](/faq/billing-lifecycle/cryptocurrency-payment-help). For payments through another gateway, contact EDIS Global Support with the original invoice number, TXID and payment reference.
 
-EDIS Global handles refund requests under our [cancellation and refund policy](/faq/billing-lifecycle/cancellation-and-refund-policy#cryptocurrency-refunds). For a payment made through an earlier payment gateway, contact us with the original invoice number, TXID and payment reference so we can locate the correct payment record.
+For a refund of a service you already paid for, contact EDIS Global Support under our [cancellation and refund policy](/faq/billing-lifecycle/cancellation-and-refund-policy#cryptocurrency-refunds).
